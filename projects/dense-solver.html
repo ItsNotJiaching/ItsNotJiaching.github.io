@@ -144,41 +144,16 @@
                 <!-- Right Column: Pictures & Side Information -->
                 <aside class="project-sidebar-col">
                     
-                    <!-- Media Card 1: Vector Architecture Diagram -->
+                    <!-- Media Card 1: Benchmark Speedup Graph -->
                     <div class="sidebar-card">
                         <div class="sidebar-media-header">
-                            <span>Architecture &bull; Matrix Tiling</span>
+                            <span>Performance Benchmark &bull; CUDA vs CPU Speedup</span>
                         </div>
                         <div class="sidebar-image-container">
-                            <svg viewBox="0 0 360 220" fill="none" xmlns="http://www.w3.org/2000/svg" style="width: 100%; height: 100%;">
-                                <rect width="360" height="220" fill="#f8fafc"/>
-                                <g opacity="0.4" stroke="#2563eb" stroke-width="1" stroke-dasharray="3 3">
-                                    <line x1="30" y1="30" x2="330" y2="30"/>
-                                    <line x1="30" y1="80" x2="330" y2="80"/>
-                                    <line x1="30" y1="130" x2="330" y2="130"/>
-                                    <line x1="30" y1="180" x2="330" y2="180"/>
-                                    <line x1="80" y1="20" x2="80" y2="200"/>
-                                    <line x1="180" y1="20" x2="180" y2="200"/>
-                                    <line x1="280" y1="20" x2="280" y2="200"/>
-                                </g>
-                                <rect x="50" y="45" width="80" height="60" rx="6" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/>
-                                <text x="90" y="75" font-family="JetBrains Mono, monospace" font-size="12" fill="#1d4ed8" text-anchor="middle" font-weight="700">Tile A</text>
-                                <text x="90" y="93" font-family="JetBrains Mono, monospace" font-size="9" fill="#2563eb" text-anchor="middle">Cache L1</text>
-
-                                <rect x="140" y="45" width="80" height="60" rx="6" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/>
-                                <text x="180" y="75" font-family="JetBrains Mono, monospace" font-size="12" fill="#1d4ed8" text-anchor="middle" font-weight="700">Tile B</text>
-                                <text x="180" y="93" font-family="JetBrains Mono, monospace" font-size="9" fill="#2563eb" text-anchor="middle">CUDA Shared</text>
-
-                                <rect x="230" y="45" width="80" height="60" rx="6" fill="#1e293b" stroke="#0f172a" stroke-width="2"/>
-                                <text x="270" y="75" font-family="JetBrains Mono, monospace" font-size="12" fill="#38bdf8" text-anchor="middle" font-weight="700">Kernel</text>
-                                <text x="270" y="93" font-family="JetBrains Mono, monospace" font-size="9" fill="#94a3b8" text-anchor="middle">20x Speedup</text>
-
-                                <rect x="80" y="135" width="200" height="40" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
-                                <text x="180" y="160" font-family="JetBrains Mono, monospace" font-size="11" fill="#475569" text-anchor="middle" font-weight="600">Global GPU Memory Buffer</text>
-                            </svg>
+                            <img src="../Images/dense_sole_speedup.png" alt="Dense LU decomposition solver speedup comparison across matrix dimensions" class="fit-contain">
                         </div>
                         <div class="sidebar-caption">
-                            <strong>Figure 1:</strong> Parallel matrix blocking strategy dividing dense matrices into cache-resident sub-tiles across CUDA streaming multiprocessors.
+                            <strong>Figure 1:</strong> Benchmark runtime and speedup comparison of CUDA GPU kernel implementation vs. single-core CPU baseline across matrix dimensions.
                         </div>
                     </div>
 

@@ -945,8 +945,36 @@ a {
     gap: 0.5rem;
 }
 
+.project-section-content ol {
+    margin-left: 1.35rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.65rem;
+}
+
 .project-section-content li {
     line-height: 1.55;
+}
+
+.project-section-content ol ul,
+.project-section-content ul ul {
+    margin-top: 0.35rem;
+    margin-left: 1.25rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+    list-style-type: disc;
+}
+
+.placeholder-tag {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.8rem;
+    color: #b45309;
+    background: #fef3c7;
+    border: 1px dashed #f59e0b;
+    padding: 0.1rem 0.4rem;
+    border-radius: var(--radius-sm);
+    font-weight: 600;
 }
 
 /* Placeholder callout block for easy user editing */
@@ -1285,3 +1313,74 @@ a {
 .exp-bullets strong {
     color: var(--text-primary);
 }
+
+/* Sidebar References (IEEE format) */
+.reference-item {
+    display: flex;
+    gap: 0.6rem;
+    font-size: 0.82rem;
+    line-height: 1.5;
+    color: var(--text-secondary);
+}
+
+.reference-number {
+    font-weight: 700;
+    color: var(--primary);
+    font-family: 'JetBrains Mono', monospace;
+    flex-shrink: 0;
+}
+
+.reference-content {
+    flex: 1;
+}
+
+.reference-content em {
+    font-style: italic;
+    color: var(--text-primary);
+}
+
+.reference-link-wrap {
+    margin-top: 0.45rem;
+}
+
+.reference-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: var(--primary);
+    text-decoration: none;
+    transition: color 0.15s ease;
+}
+
+.reference-link:hover {
+    color: var(--primary-hover);
+    text-decoration: underline;
+}
+
+/* Citation superscripts */
+.citation-sup {
+    font-size: 0.75em;
+    vertical-align: super;
+    line-height: 0;
+}
+
+.citation-sup a {
+    color: var(--primary);
+    font-weight: 600;
+    text-decoration: none;
+    padding: 0 0.1rem;
+}
+
+.citation-sup a:hover {
+    color: var(--primary-hover);
+    text-decoration: underline;
+}
+
+#references:target {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+

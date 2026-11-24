@@ -102,7 +102,12 @@
                             Objectives
                         </h2>
                         <div class="project-section-content">
-                            <p class="placeholder-text">[Placeholder: Objectives]</p>
+                            <p>
+                                Content-addressable memory (CAM), or associative memory, takes the contents/bits that are desired in the search line (sl), and the output of each CAM memory cell represents whether the bit searched for exists in the cell. While it is a critical technology in databases, computer networking, and translation look-aside buffers (TLBs), CAM sizes are too big! Foundries overlook CAM innovation for SRAM optimizations.
+                            </p>
+                            <p>
+                                A solution, as proposed in &ldquo;A 28 nm Configurable Memory (TCAM/BCAM/SRAM) Using Push-Rule 6T Bit Cell Enabling Logic-in-Memory,&rdquo;<sup class="citation-sup"><a href="#references" title="Jump to reference [1]">[1]</a></sup> combines SRAM and CAM so they are interchangeable. This configurable memory is what I implemented.
+                            </p>
                         </div>
                     </section>
 
@@ -113,7 +118,27 @@
                             Methods / Steps
                         </h2>
                         <div class="project-section-content">
-                            <p class="placeholder-text">[Placeholder: Methods/Steps]</p>
+                            <p>From scratch, I built:</p>
+                            <ol>
+                                <li>Basic two-gate CMOS inverter, 90nm NMOS and 180nm PMOS</li>
+                                <li>6T SRAM cell, consisting of two inverters and two NMOS transistors <span class="placeholder-tag">[Placeholder: Dig up values]</span></li>
+                                <li>
+                                    Dual-mode sense amplifier module:
+                                    <ul>
+                                        <li>In CAM mode, cross-coupled inverters operate independently, so there are two sense amplifiers</li>
+                                        <li>In SRAM mode, cross-coupled inverters are in parallel, creating one sense amplifier</li>
+                                        <li>Sense amplifier wants to be biased to pull down, so set NMOS to 180nm, PMOS to 180nm</li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    Buffer combining two differently-sized inverters in series:
+                                    <ul>
+                                        <li>Sizing: First inverter 180nm NMOS/360nm PMOS, second inverter depends on output load (but always larger than the first)</li>
+                                    </ul>
+                                </li>
+                                <li>4&times;4 6T SRAM array</li>
+                                <li>A fully-functional 4-bit configurable CAM/SRAM memory layout consisting of the 4&times;4 6T SRAM array, 4 sense amplifiers, and 4 buffers.</li>
+                            </ol>
                         </div>
                     </section>
 
@@ -144,31 +169,16 @@
                 <!-- Right Column: Pictures & Side Information -->
                 <aside class="project-sidebar-col">
                     
-                    <!-- Media Card 1: Vector Memory Schematic -->
+                    <!-- Media Card 1: CAM/SRAM Architecture & Layout -->
                     <div class="sidebar-card">
                         <div class="sidebar-media-header">
-                            <span>VLSI Architecture &bull; 6T Dual-Mode</span>
+                            <span>VLSI Architecture &bull; CAM/SRAM Design</span>
                         </div>
                         <div class="sidebar-image-container">
-                            <svg viewBox="0 0 360 220" fill="none" xmlns="http://www.w3.org/2000/svg" style="width: 100%; height: 100%;">
-                                <rect width="360" height="220" fill="#f8fafc"/>
-                                <rect x="40" y="30" width="280" height="160" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
-                                
-                                <rect x="55" y="45" width="115" height="130" rx="4" fill="#f0fdf4" stroke="#22c55e" stroke-width="1.5"/>
-                                <text x="112" y="80" font-family="JetBrains Mono, monospace" font-size="12" fill="#15803d" text-anchor="middle" font-weight="700">6T SRAM</text>
-                                <text x="112" y="100" font-family="JetBrains Mono, monospace" font-size="9" fill="#16a34a" text-anchor="middle">Standard Array</text>
-                                <text x="112" y="120" font-family="JetBrains Mono, monospace" font-size="8" fill="#64748b" text-anchor="middle">High Density</text>
-                                
-                                <rect x="190" y="45" width="115" height="130" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
-                                <text x="247" y="80" font-family="JetBrains Mono, monospace" font-size="12" fill="#1d4ed8" text-anchor="middle" font-weight="700">CAM Mode</text>
-                                <text x="247" y="100" font-family="JetBrains Mono, monospace" font-size="9" fill="#3b82f6" text-anchor="middle">Search Lines</text>
-                                <text x="247" y="120" font-family="JetBrains Mono, monospace" font-size="8" fill="#64748b" text-anchor="middle">Matchline Detect</text>
-
-                                <line x1="170" y1="110" x2="190" y2="110" stroke="#0f172a" stroke-width="2"/>
-                            </svg>
+                            <img src="../Images/cam_sram_example.png" alt="Configurable CAM/SRAM hybrid memory architecture layout" class="fit-contain">
                         </div>
                         <div class="sidebar-caption">
-                            <strong>Figure 1:</strong> High-level functional partitioning of the configurable memory cell operating alternately as high-density 6T SRAM and parallel CAM match array.
+                            <strong>Figure 1:</strong> Configurable CAM/SRAM memory architecture layout and bitcell schematic design in Cadence Virtuoso.
                         </div>
                     </div>
 
@@ -179,11 +189,11 @@
                             <div class="specs-list">
                                 <div class="spec-row">
                                     <span class="spec-label">Course / Setting</span>
-                                    <span class="spec-value">EC571 &bull; Advanced VLSI Design</span>
+                                    <span class="spec-value">EC571 &bull; Digital VLSI Design</span>
                                 </div>
                                 <div class="spec-row">
-                                    <span class="spec-label">EDA Tools</span>
-                                    <span class="spec-value">Cadence Virtuoso, Spectre, Analog Design Environment (ADE)</span>
+                                    <span class="spec-label">Tools</span>
+                                    <span class="spec-value">Cadence Virtuoso, Spectre, DRC, LVS, Parasitic Extraction</span>
                                 </div>
                                 <div class="spec-row">
                                     <span class="spec-label">Key Achievement</span>
@@ -200,6 +210,24 @@
                                 <a href="../resumes/resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
                                     <span>View Resume (PDF)</span>
                                 </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- References Card (IEEE Format) -->
+                    <div class="sidebar-card" id="references">
+                        <div class="sidebar-quick-specs">
+                            <h3 class="sidebar-specs-title">References</h3>
+                            <div class="reference-item" id="ref-1">
+                                <span class="reference-number">[1]</span>
+                                <div class="reference-content">
+                                    S. Jeloka, N. B. Akesh, D. Sylvester, and D. Blaauw, &ldquo;A 28 nm Configurable Memory (TCAM/BCAM/SRAM) Using Push-Rule 6T Bit Cell Enabling Logic-in-Memory,&rdquo; <em>IEEE Journal of Solid-State Circuits</em>, vol. 51, no. 4, pp. 1009&ndash;1021, Apr. 2016.
+                                    <div class="reference-link-wrap">
+                                        <a href="https://ieeexplore.ieee.org/document/7400984" target="_blank" rel="noopener noreferrer" class="reference-link">
+                                            <span>IEEE Xplore (Doc #7400984) &rarr;</span>
+                                        </a>
+                                    </div>
+                                </div>
                             </div>
                         </div>
                     </div>
@@ -227,6 +255,10 @@
                 <p class="footer-meta">Boston University &bull; Class of 2027</p>
             </div>
             <div class="footer-socials">
+                <a href="../index.html" class="footer-link">Projects</a>
+                <span class="footer-sep">&bull;</span>
+                <a href="../experience.html" class="footer-link">Experience</a>
+                <span class="footer-sep">&bull;</span>
                 <a href="../resumes/resume.pdf" target="_blank" rel="noopener noreferrer" class="footer-link">Resume</a>
                 <span class="footer-sep">&bull;</span>
                 <a href="https://github.com/ItsNotJiaching" target="_blank" rel="noopener noreferrer" class="footer-link">GitHub</a>
