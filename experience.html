@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Experience &amp; Leadership | Jiaxing Wang</title>
-    <meta name="description" content="Engineering internships, undergraduate research, teaching assistantships, and design team leadership of Jiaxing Wang — Boston University Computer Engineering.">
+    <title>Experience | Jiaxing Wang</title>
+    <meta name="description" content="My internships, undergraduate research, teaching assistantships, and design team leadership.">
     
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -23,6 +23,9 @@
             
             <nav class="nav-links" aria-label="Main Navigation">
                 <a href="index.html" class="nav-link">
+                    <span>Home</span>
+                </a>
+                <a href="projects.html" class="nav-link">
                     <span>Projects</span>
                 </a>
                 <a href="experience.html" class="nav-link active-nav">
@@ -37,18 +40,6 @@
                     </svg>
                     <span>Resume</span>
                 </a>
-                <a href="https://github.com/ItsNotJiaching" target="_blank" rel="noopener noreferrer" class="nav-link" title="GitHub Profile">
-                    <svg class="icon" viewBox="0 0 24 24" fill="currentColor" width="18" height="18" aria-hidden="true">
-                        <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
-                    </svg>
-                    <span>GitHub</span>
-                </a>
-                <a href="https://www.linkedin.com/in/jiaxingwang1" target="_blank" rel="noopener noreferrer" class="nav-link" title="LinkedIn Profile">
-                    <svg class="icon" viewBox="0 0 24 24" fill="currentColor" width="18" height="18" aria-hidden="true">
-                        <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9h2.79v8.37H6.46v-8.37M7.86 6.55a1.62 1.62 0 1 0 0 3.24 1.62 1.62 0 0 0 0-3.24z"/>
-                    </svg>
-                    <span>LinkedIn</span>
-                </a>
                 <a href="mailto:jiaxingw@bu.edu" class="nav-link btn-contact" title="Send Email">
                     <span>Contact</span>
                 </a>
@@ -59,26 +50,16 @@
     <!-- Hero Banner -->
     <section class="showcase-hero">
         <div class="container">
-            <div class="hero-badge-row">
-                <span class="status-pill"><span class="pulse-dot"></span> Work Experience &bull; Leadership &bull; Activities</span>
-            </div>
             <h1 class="hero-title">Experience &amp; Leadership</h1>
             <p class="hero-subtitle">
-                A summary of engineering internships, academic research, teaching assistantships, and campus leadership. All initial details are pulled directly from my resume with editable sections to expand upon.
+                An extended summary of my work experience and extracurricular activities.
             </p>
-            <div class="header-action-links">
-                <a href="./resumes/resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
-                    <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16" aria-hidden="true">
-                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
-                        <polyline points="14 2 14 8 20 8"></polyline>
-                        <line x1="16" y1="13" x2="8" y2="13"></line>
-                        <line x1="16" y1="17" x2="8" y2="17"></line>
-                    </svg>
-                    <span>Download Official Resume (PDF)</span>
-                </a>
-                <a href="index.html" class="btn btn-secondary">
-                    <span>&larr; View Projects Showcase</span>
-                </a>
+
+            <!-- Consolidated Skill Filter Sections (populated from unified SKILL_GROUPS in script.js) -->
+            <div class="skill-filter-sections" id="expSkillFilters" role="group" aria-label="Filter experience by tool or subject">
+                <div class="skill-filter-bar">
+                    <button type="button" class="skill-pill active" data-skill="all" aria-pressed="true">All</button>
+                </div>
             </div>
         </div>
     </section>
@@ -88,12 +69,11 @@
         <div class="container experience-container">
 
             <!-- 1. Work Experience & Internships -->
-            <section class="exp-group">
+            <section class="exp-group" id="work">
                 <div class="exp-group-header">
                     <div class="exp-group-icon">&#128188;</div>
                     <div>
                         <h2 class="exp-group-title">Work Experience &amp; Internships</h2>
-                        <p class="exp-group-subtitle">Industry roles in regional electrical engineering and academic research</p>
                     </div>
                 </div>
 
@@ -110,7 +90,7 @@
                         </div>
                         <ul class="exp-bullets">
                             <li>
-                                Designed a <strong>140MW electrical distribution grid load transfer strategy</strong> across 4kV and 27kV feeders by optimizing network boundary configurations, reducing projected capital costs by <strong>60%</strong> through targeted feeder consolidation and routing analysis.
+                                Designed a <strong>140MW electrical distribution grid load transfer strategy</strong> across 4kV and 27kV feeders by optimizing network boundary configurations, <strong>reducing projected capital costs by 60%</strong> through targeted feeder consolidation and routing analysis.
                             </li>
                             <li>
                                 Developed a cash-flow-driven <strong>material demand forecasting model</strong> in Excel with dynamic budget allocation, enabling Supply Chain and Construction Management to accurately allocate resources across multi-year capital procurement cycles.
@@ -119,11 +99,9 @@
                                 Maintained and cross-referenced distribution network documentation against live project schedules, identifying load transfer feasibility constraints and supporting engineering decision-making for capacity planning across the Brooklyn/Queens regional grid.
                             </li>
                         </ul>
-                        <div class="placeholder-box">
-                            <span class="placeholder-badge">Editable Placeholder</span>
-                            <p class="placeholder-text">
-                                [Placeholder: Add additional responsibilities, specific software tools used, construction tracking accomplishments, or field inspection notes here. Lorem ipsum dolor sit amet, consectetur adipiscing elit.]
-                            </p>
+                        <div class="tech-tags exp-tags">
+                            <span class="tech-tag">Excel</span>
+                            <span class="tech-tag">Energy &amp; Power Systems</span>
                         </div>
                     </article>
 
@@ -132,20 +110,23 @@
                         <div class="exp-card-header">
                             <div>
                                 <h3 class="exp-role">Undergraduate Student Researcher</h3>
-                                <div class="exp-company">Boston University &bull; Boston, MA</div>
+                                <div class="exp-company">Boston University STIR Lab &bull; Boston, MA</div>
                             </div>
                             <span class="exp-date-pill">Feb 2026 &ndash; Present</span>
                         </div>
                         <ul class="exp-bullets">
                             <li>
-                                Investigated <strong>finite rate of innovation (FRI) signal theory</strong> applied to scanning electron microscopy (SEM) imaging in MATLAB, developing <strong>sub-Nyquist sampling frameworks</strong> to accurately reconstruct Dirac comb signal parameters.
+                                Conducting SEM signal processing research in the Signal Transformation and Image Representation (STIR) Group under Prof. Vivek Goyal, building MATLAB sub-Nyquist finite rate of innovation (FRI) reconstruction, scan segmentation, and empirical LTI/FWHM diagnostics to guide peak-width and noise modeling.
                             </li>
                         </ul>
-                        <div class="placeholder-box">
-                            <span class="placeholder-badge">Editable Placeholder</span>
-                            <p class="placeholder-text">
-                                [Placeholder: Add faculty advisor/lab name, microscopy equipment used, ongoing signal processing algorithms, or planned publications here. Lorem ipsum dolor sit amet.]
-                            </p>
+                        <div class="tech-tags exp-tags">
+                            <span class="tech-tag">MATLAB</span>
+                            <span class="tech-tag">Signal Processing</span>
+                        </div>
+                        <div class="card-actions exp-actions">
+                            <a href="projects/fri-sampling.html" class="btn btn-primary">
+                                <span>SEM Signal Modeling Project &rarr;</span>
+                            </a>
                         </div>
                     </article>
 
@@ -166,69 +147,11 @@
                                 Managed high-volume documentation workflows, organizing and cataloging <strong>500+ installation confirmation forms and 190 test sheets</strong> to improve auditability and retrieval time.
                             </li>
                         </ul>
-                        <div class="placeholder-box">
-                            <span class="placeholder-badge">Editable Placeholder</span>
-                            <p class="placeholder-text">
-                                [Placeholder: Add subway line projects, signal overhaul deliverables, schedule tracking tools, or field inspection notes here.]
-                            </p>
+                        <div class="tech-tags exp-tags">
+                            <span class="tech-tag">Excel</span>
                         </div>
                     </article>
 
-                </div>
-            </section>
-
-            <!-- 2. Clubs & Design Teams -->
-            <section class="exp-group">
-                <div class="exp-group-header">
-                    <div class="exp-group-icon">&#127950;</div>
-                    <div>
-                        <h2 class="exp-group-title">Clubs &amp; Engineering Teams</h2>
-                        <p class="exp-group-subtitle">Competitive design teams and hands-on collegiate hardware projects</p>
-                    </div>
-                </div>
-
-                <div class="exp-cards-list">
-                    
-                    <!-- BU Terrier Motorsport -->
-                    <article class="exp-card">
-                        <div class="exp-card-header">
-                            <div>
-                                <h3 class="exp-role">Electrical Hardware Engineer &bull; GLV Safety</h3>
-                                <div class="exp-company">BU Terrier Motorsport &bull; Formula Hybrid+Electric (FH+E)</div>
-                            </div>
-                            <span class="exp-date-pill">2024 &ndash; Present</span>
-                        </div>
-                        <ul class="exp-bullets">
-                            <li>
-                                Benchmarked, designed, routed, and assembled custom <strong>AMS/IMD electromechanical safety latch PCBs</strong> in KiCad for the Ground Low-Voltage (GLV) system of the electric formula racecar to satisfy strict SAE competition regulations.
-                            </li>
-                            <li>
-                                Solder-assembled surface mount components, bench-tested latch triggers and reset loops, and validated fault isolation with onboard vehicle wiring harnesses.
-                            </li>
-                        </ul>
-                        <div class="placeholder-box">
-                            <span class="placeholder-badge">Editable Placeholder</span>
-                            <p class="placeholder-text">
-                                [Placeholder: Add team leadership roles, race competition attendance, dynamometer testing sessions, or additional vehicle subsystems worked on here. Lorem ipsum dolor sit amet.]
-                            </p>
-                        </div>
-                    </article>
-
-                </div>
-            </section>
-
-            <!-- 3. Leadership & Campus Involvement -->
-            <section class="exp-group">
-                <div class="exp-group-header">
-                    <div class="exp-group-icon">&#127891;</div>
-                    <div>
-                        <h2 class="exp-group-title">Leadership &amp; Teaching</h2>
-                        <p class="exp-group-subtitle">Academic instruction, mentoring, and event management</p>
-                    </div>
-                </div>
-
-                <div class="exp-cards-list">
-                    
                     <!-- Teaching Assistant -->
                     <article class="exp-card">
                         <div class="exp-card-header">
@@ -240,26 +163,37 @@
                         </div>
                         <ul class="exp-bullets">
                             <li>
-                                Supported four engineering courses: <strong>Statics</strong>, <strong>Probability &amp; Statistics</strong>, <strong>Computer Organization</strong>, and <strong>Applied Algorithms</strong>.
+                                Supported four engineering courses: <strong>Statics</strong>, <strong>Probability &amp; Statistics</strong>, <strong>Computer Organization</strong>, and <strong>Algorithms</strong>.
                             </li>
                             <li>
                                 Served classes of up to <strong>150 students</strong> through weekly lecture office hours, laboratory demonstrations, exam review sessions, and homework code walkthroughs.
                             </li>
                             <li>
-                                Applied <strong>Socratic questioning and didactic conversation</strong> during weekly office hours to guide students toward first-principles understanding, probing conceptual gaps at the lowest level.
+                                Guided students toward <strong>first-principles understanding</strong> by applying Socratic questioning to probe conceptual gaps at the lowest level during weekly office hours.
                             </li>
                             <li>
-                                Conducted <strong>adaptive laboratory and code demo sessions</strong> by calibrating guidance depth to individual student comprehension.
+                                Conducted <strong>adaptive lab and code demo sessions</strong> by calibrating guidance depth to individual student comprehension.
                             </li>
                         </ul>
-                        <div class="placeholder-box">
-                            <span class="placeholder-badge">Editable Placeholder</span>
-                            <p class="placeholder-text">
-                                [Placeholder: Add notable mentoring highlights, lab equipment instruction, student feedback ratings, or grading responsibilities here. Lorem ipsum dolor sit amet.]
-                            </p>
+                        <div class="tech-tags exp-tags">
+                            <span class="tech-tag">Teaching &amp; Education</span>
                         </div>
                     </article>
 
+                </div>
+            </section>
+
+            <!-- 2. Clubs -->
+            <section class="exp-group" id="clubs">
+                <div class="exp-group-header">
+                    <div class="exp-group-icon">&#128101;</div>
+                    <div>
+                        <h2 class="exp-group-title">Clubs</h2>
+                    </div>
+                </div>
+
+                <div class="exp-cards-list">
+                    
                     <!-- MIT Science Bowl -->
                     <article class="exp-card">
                         <div class="exp-card-header">
@@ -277,49 +211,48 @@
                                 Served as the central coordination point for real-time logistics execution, tournament room scheduling, and dispute resolution during competition weekends.
                             </li>
                         </ul>
-                        <div class="placeholder-box">
-                            <span class="placeholder-badge">Editable Placeholder</span>
-                            <p class="placeholder-text">
-                                [Placeholder: Add software/scheduling tools used, committee management details, or event scaling metrics here. Lorem ipsum dolor sit amet.]
-                            </p>
+                        <div class="tech-tags exp-tags">
+                            <span class="tech-tag">Teaching &amp; Education</span>
                         </div>
                     </article>
 
-                </div>
-            </section>
-
-            <!-- 4. Education & Academic Background -->
-            <section class="exp-group">
-                <div class="exp-group-header">
-                    <div class="exp-group-icon">&#127979;</div>
-                    <div>
-                        <h2 class="exp-group-title">Education &amp; Academic Honors</h2>
-                        <p class="exp-group-subtitle">Degree, GPA, honors, and core coursework</p>
-                    </div>
-                </div>
-
-                <div class="exp-cards-list">
+                    <!-- BU Terrier Motorsport -->
                     <article class="exp-card">
                         <div class="exp-card-header">
                             <div>
-                                <h3 class="exp-role">Bachelor of Science in Computer Engineering</h3>
-                                <div class="exp-company">Boston University &bull; Minor in Electrical Engineering &bull; Boston, MA</div>
+                                <h3 class="exp-role">Electrical Hardware Engineer &bull; GLV Safety</h3>
+                                <div class="exp-company">BU Terrier Motorsport</div>
                             </div>
-                            <span class="exp-date-pill">Expected May 2027</span>
+                            <span class="exp-date-pill">Sep 2023 &ndash; Dec 2024</span>
                         </div>
                         <ul class="exp-bullets">
-                            <li><strong>GPA:</strong> 3.91 / 4.0 (Dean's List)</li>
-                            <li><strong>Relevant Coursework:</strong> Digital VLSI Design (EC571), High Performance Programming (EC527), Deep Learning (EC523), Operating Systems, Electronics, Logic Design (EC311), Software Engineering (EC327), Engineering Mechanics (EK301), Product Design (EK210).</li>
+                            <li>
+                                Benchmarked, designed, routed in KiCad, SMD-assembled, and bench-tested custom <strong>AMS/IMD electromechanical safety latch PCBs</strong> to validate GLV fault isolation and reset loops for Formula Hybrid+Electric (FH+E) compliance.
+                            </li>
                         </ul>
-                        <div class="placeholder-box">
-                            <span class="placeholder-badge">Editable Placeholder</span>
-                            <p class="placeholder-text">
-                                [Placeholder: Add additional academic awards, scholarships, societies (e.g. IEEE, Tau Beta Pi, Eta Kappa Nu), or senior design capstone details here. Lorem ipsum dolor sit amet.]
-                            </p>
+                        <div class="tech-tags exp-tags">
+                            <span class="tech-tag">KiCAD</span>
+                            <span class="tech-tag">Hardware</span>
+                        </div>
+                        <div class="card-actions exp-actions">
+                            <a href="projects/electric-car-latches.html" class="btn btn-primary">
+                                <span>Electric Racecar Safety Latches Project &rarr;</span>
+                            </a>
                         </div>
                     </article>
+
                 </div>
             </section>
+
+            <!-- Empty state when filter yields no matches -->
+            <div class="no-results" id="expNoResults" style="display: none;">
+                <p class="no-results-title">No experience entries matched this filter.</p>
+                <p class="no-results-text">Select "All" to view every role, or see projects using this tool.</p>
+                <div class="no-results-actions">
+                    <a href="projects.html" class="btn btn-primary" id="expCrossLink">View in Projects &rarr;</a>
+                    <button class="btn btn-outline" id="expResetFilters">Show All Experience</button>
+                </div>
+            </div>
 
         </div>
     </main>
@@ -332,8 +265,6 @@
                 <p class="footer-meta">Boston University &bull; Class of 2027</p>
             </div>
             <div class="footer-socials">
-                <a href="index.html" class="footer-link">Projects</a>
-                <span class="footer-sep">&bull;</span>
                 <a href="./resumes/resume.pdf" target="_blank" rel="noopener noreferrer" class="footer-link">Resume</a>
                 <span class="footer-sep">&bull;</span>
                 <a href="https://github.com/ItsNotJiaching" target="_blank" rel="noopener noreferrer" class="footer-link">GitHub</a>
@@ -343,9 +274,8 @@
                 <a href="mailto:jiaxingw@bu.edu" class="footer-link">jiaxingw@bu.edu</a>
             </div>
         </div>
-        <div class="container footer-bottom">
-            <p>&copy; 2026 Jiaxing Wang. Hosted on GitHub Pages (ItsNotJiaching.github.io).</p>
-        </div>
     </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>

@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sampling via Finite Rate of Innovation (FRI) | Jiaxing Wang</title>
-    <meta name="description" content="Sub-Nyquist parametric signal reconstruction and finite rate of innovation (FRI) theory applied to scanning electron and focused-ion beam microscopy.">
+    <title>SEM Signal Modeling: FRI &amp; Peak Detection | Jiaxing Wang</title>
+    <meta name="description" content="STIR Lab undergraduate research under Prof. Vivek Goyal evaluating sub-Nyquist Finite Rate of Innovation (FRI) sampling, LTI system testing, and peak modeling for scanning electron microscopy (SEM).">
     
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -23,6 +23,9 @@
             
             <nav class="nav-links" aria-label="Project Navigation">
                 <a href="../index.html" class="nav-link">
+                    <span>Home</span>
+                </a>
+                <a href="../projects.html" class="nav-link">
                     <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18" aria-hidden="true">
                         <line x1="19" y1="12" x2="5" y2="12"></line>
                         <polyline points="12 19 5 12 12 5"></polyline>
@@ -55,33 +58,33 @@
     <header class="project-detail-header">
         <div class="container">
             <nav class="breadcrumb-nav">
-                <a href="../index.html" class="breadcrumb-link">
+                <a href="../projects.html" class="breadcrumb-link">
                     &larr; Back to all projects
                 </a>
             </nav>
 
             <div class="project-page-meta">
                 <span class="category-tag tag-signal-proc">Signal Processing &amp; Statistics</span>
-                <span class="context-label">Boston University &bull; Undergraduate Research</span>
+                <span class="context-label">STIR Lab &bull; Boston University</span>
             </div>
 
-            <h1 class="project-page-title">Sampling via Finite Rate of Innovation (FRI)</h1>
+            <h1 class="project-page-title">SEM Signal Modeling: FRI &amp; Peak Detection</h1>
             <p class="project-page-subtitle">
-                Investigating continuous-domain parametric signal reconstruction using Finite Rate of Innovation (FRI) mathematical theory applied to scanning electron microscopy (SEM) and focused-ion beam (FIB) telemetry in MATLAB.
+                In the Signal Transformation and Image Representation (STIR) lab under Prof. Vivek Goyal, I built MATLAB and Python signal processing pipelines to recover sparse scanning electron microscopy (SEM) detector events, evaluating Finite Rate of Innovation (FRI) sampling before pivoting toward peak detection and physical pulse-width modeling.
             </p>
 
             <div class="project-chips-row">
                 <div class="project-chip-item">
-                    <span>Role:</span> <strong>Undergraduate Student Researcher</strong>
+                    <span>Lab:</span> <strong>STIR Lab (Prof. Vivek Goyal)</strong>
                 </div>
                 <div class="project-chip-item">
-                    <span>Timeline:</span> <strong>Feb 2026 &ndash; Present</strong>
+                    <span>Modality:</span> <strong>Scanning Electron Microscopy (SEM)</strong>
                 </div>
                 <div class="project-chip-item">
-                    <span>Domain:</span> <strong>Signal Processing &amp; Statistical Inference</strong>
+                    <span>Tools:</span> <strong>MATLAB &bull; Python</strong>
                 </div>
                 <div class="project-chip-item">
-                    <span>Status:</span> <strong>Active Research</strong>
+                    <span>Status:</span> <strong>Active Research &bull; Code Private</strong>
                 </div>
             </div>
         </div>
@@ -102,7 +105,12 @@
                             Objectives
                         </h2>
                         <div class="project-section-content">
-                            <p class="placeholder-text">[Placeholder: Objectives]</p>
+                            <p>
+                                Scanning electron microscopy (SEM) waveforms capture detector pulse events whose arrival times and amplitudes encode underlying imaging features. However, raw measurements contain closely spaced pile-up overlaps and noise. Our group is looking for a unified signal-processing framework that can model and explain the imperfect signal data we see.
+                            </p>
+                            <p>
+                                Initially, I investigated <strong>Finite Rate of Innovation (FRI)</strong> reconstruction<sup class="citation-sup"><a href="#references" title="Jump to reference [1]">[1]</a></sup> to test recovering sparse pulse trains at sub-Nyquist sampling rates (<em>N</em><sub>fri</sub> &ge; 2<em>K</em> + 1). After characterizing empirical pulse shapes and widths, we concluded that FRI is not a good fit for modeling this detector and shifted our objective toward direct <strong>peak detection</strong> paired with modeling peak widths, the LTI system response, and signal noise.
+                            </p>
                         </div>
                     </section>
 
@@ -113,7 +121,38 @@
                             Methods / Steps
                         </h2>
                         <div class="project-section-content">
-                            <p class="placeholder-text">[Placeholder: Methods/Steps]</p>
+                            <p>From scratch, I built a pipeline spanning scan segmentation, sub-Nyquist FRI reconstruction, and empirical pulse diagnostics:</p>
+                            <ol>
+                                <li>
+                                    Automated scan-window segmentation (Python + MATLAB):
+                                    <ul>
+                                        <li>Built a preprocessing script to parse control scan waveforms and isolate active linear-sweep intervals while discarding flyback and dwell segments.</li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    10-step Finite Rate of Innovation (FRI) reconstruction pipeline:
+                                    <ul>
+                                        <li>Applied median baseline removal and adaptive noise-floor thresholding to estimate local sparsity order <em>K</em>.</li>
+                                        <li>Evaluated sampling kernels (periodic Dirichlet low-pass, E-splines, Sum-of-Sincs, Gaussian, and causal exponential) and extracted symmetric Fourier coefficients from sub-Nyquist samples.</li>
+                                        <li>Implemented iterative Cadzow denoising (alternating rank-<em>K</em> SVD truncation and Toeplitz diagonal averaging), annihilating-filter polynomial root finding, unit-circle projection, and regularized Vandermonde least-squares amplitude estimation.</li>
+                                        <li>Calibrated continuous Dirac area weights back to physical peak amplitudes via an effective pulse integration width on one unified synthetic-and-experimental code path.</li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    Windowed / block-by-block FRI scaling:
+                                    <ul>
+                                        <li>Partitioned long sweeps into configurable blocks to keep annihilating polynomial degrees small, reduce non-stationary baseline drift, avoid high-degree root instability, tighten Rayleigh spatial resolution, and skip quiet intervals cleanly.</li>
+                                    </ul>
+                                </li>
+                                <li>
+                                    Peak detection, LTI testing, and residual deconvolution:
+                                    <ul>
+                                        <li>Created a fast standalone peak-detection module with sub-sample linear-interpolated Full Width at Half Maximum (FWHM) estimation and nearest-neighbor isolation filtering to separate clean single events from pile-up overlaps.</li>
+                                        <li>Built diagnostic histograms and width-vs.-amplitude linear regressions to empirically test detector LTI invariance.</li>
+                                        <li>Prototyped iterative CLEAN-style residual deconvolution and non-negative least-squares fitting to separate overlapping pulse shoulders down to the noise floor.</li>
+                                    </ul>
+                                </li>
+                            </ol>
                         </div>
                     </section>
 
@@ -124,7 +163,16 @@
                             Results
                         </h2>
                         <div class="project-section-content">
-                            <p class="placeholder-text">[Placeholder: Results]</p>
+                            <p><strong>Synthetic Benchmarks (Sanitized Example):</strong></p>
+                            <ul>
+                                <li>On idealized synthetic Dirac impulse trains convolved with simulated low-pass kernels (Figure 1), the FRI solver recovered event times and normalized amplitudes down to numerical precision limits from minimal 2<em>K</em> + 1 sub-Nyquist samples.</li>
+                                <li>Partitioning long synthetic traces into local blocks improved Vandermonde conditioning and separated closely spaced impulse clusters cleanly.</li>
+                            </ul>
+                            <p><strong>Qualitative Detector Findings &amp; Modeling Pivot:</strong></p>
+                            <ul>
+                                <li>Filtering isolated single events away from pile-up overlaps and regressing FWHM against amplitude (illustrated qualitatively on synthetic data in Figure 2) revealed asymmetric pulse shapes and <strong>quasi-LTI (weakly nonlinear) pulse broadening</strong> at higher amplitudes rather than a strictly shift-invariant channel.</li>
+                                <li>Because experimental SEM waveforms deviate from ideal parametric LTI assumptions, we concluded that FRI is not well-suited for our modeling problem and pivoted the research focus toward direct peak detection and building a physical model explaining peak widths, system LTI response, and waveform noise.</li>
+                            </ul>
                         </div>
                     </section>
 
@@ -135,7 +183,19 @@
                             Learning Outcomes, Next Steps
                         </h2>
                         <div class="project-section-content">
-                            <p class="placeholder-text">[Placeholder: Learning outcomes, next steps]</p>
+                            <p>From this project, I was able to:</p>
+                            <ol>
+                                <li>Translate continuous-time FRI sampling theory (annihilating filters, Cadzow SVD/Toeplitz denoising, Vandermonde least squares) into working MATLAB and Python code</li>
+                                <li>Develop empirical system-identification tests (sub-sample FWHM extraction, isolation filtering, width-vs.-amplitude regression) to validate theoretical LTI assumptions</li>
+                                <li>Recognize when an idealized parametric solver breaks down under physical detector realities like asymmetric tails, baseline drift, pile-up, and nonlinear pulse broadening</li>
+                                <li>Evaluate sparse recovery methods side by side, comparing sub-Nyquist root-finding against greedy CLEAN residual pursuit and non-negative least squares</li>
+                            </ol>
+                            <p>Next Steps:</p>
+                            <ol>
+                                <li>Refine the standalone peak-detection pipeline for reliable event extraction without relying on FRI kernel assumptions</li>
+                                <li>Develop a statistical and physical model explaining observed peak widths, the detector LTI response, and waveform noise</li>
+                                <li>Verify the peak-width, LTI, and noise model against controlled ground-truth detector simulations</li>
+                            </ol>
                         </div>
                     </section>
 
@@ -143,37 +203,6 @@
 
                 <!-- Right Column: Pictures & Side Information -->
                 <aside class="project-sidebar-col">
-                    
-                    <!-- Media Card 1: Vector Impulses Illustration -->
-                    <div class="sidebar-card">
-                        <div class="sidebar-media-header">
-                            <span>Signal Theory &bull; Dirac Pulse Reconstruction</span>
-                        </div>
-                        <div class="sidebar-image-container">
-                            <svg viewBox="0 0 360 220" fill="none" xmlns="http://www.w3.org/2000/svg" style="width: 100%; height: 100%;">
-                                <rect width="360" height="220" fill="#f8fafc"/>
-                                <!-- Discrete impulses / signal pulse -->
-                                <line x1="30" y1="160" x2="330" y2="160" stroke="#cbd5e1" stroke-width="2"/>
-                                <line x1="75" y1="160" x2="75" y2="80" stroke="#0284c7" stroke-width="3" stroke-linecap="round"/>
-                                <circle cx="75" cy="80" r="5" fill="#0284c7"/>
-                                
-                                <line x1="145" y1="160" x2="145" y2="45" stroke="#0284c7" stroke-width="3" stroke-linecap="round"/>
-                                <circle cx="145" cy="45" r="5" fill="#0284c7"/>
-                                
-                                <line x1="215" y1="160" x2="215" y2="95" stroke="#0284c7" stroke-width="3" stroke-linecap="round"/>
-                                <circle cx="215" cy="95" r="5" fill="#0284c7"/>
-
-                                <line x1="285" y1="160" x2="285" y2="65" stroke="#0284c7" stroke-width="3" stroke-linecap="round"/>
-                                <circle cx="285" cy="65" r="5" fill="#0284c7"/>
-
-                                <path d="M30 160 C 55 160, 65 80, 75 80 C 85 80, 125 160, 135 160 C 140 160, 142 45, 145 45 C 148 45, 200 160, 210 160 C 212 160, 213 95, 215 95 C 218 95, 275 160, 280 160 C 282 160, 283 65, 285 65 C 288 65, 315 160, 330 160" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="4 4"/>
-                                <text x="180" y="200" font-family="JetBrains Mono, monospace" font-size="10" fill="#0369a1" text-anchor="middle" font-weight="600">Continuous Sub-Nyquist Signal Trajectory</text>
-                            </svg>
-                        </div>
-                        <div class="sidebar-caption">
-                            <strong>Figure 1:</strong> Finite Rate of Innovation model illustrating exact parametric reconstruction of sparse continuous Dirac pulses from low-rate sub-Nyquist samples.
-                        </div>
-                    </div>
 
                     <!-- Quick Specs Card -->
                     <div class="sidebar-card">
@@ -181,26 +210,26 @@
                             <h3 class="sidebar-specs-title">Research Details &amp; Links</h3>
                             <div class="specs-list">
                                 <div class="spec-row">
-                                    <span class="spec-label">Institution</span>
-                                    <span class="spec-value">Boston University &bull; Undergraduate Research</span>
+                                    <span class="spec-label">Research Group</span>
+                                    <span class="spec-value">STIR Lab &bull; Prof. Vivek Goyal</span>
                                 </div>
                                 <div class="spec-row">
-                                    <span class="spec-label">Timeline</span>
-                                    <span class="spec-value">Feb 2026 &ndash; Present (Active)</span>
+                                    <span class="spec-label">Institution &amp; Timeline</span>
+                                    <span class="spec-value">Boston University &bull; Feb 2026 &ndash; Present</span>
                                 </div>
                                 <div class="spec-row">
-                                    <span class="spec-label">Domain</span>
-                                    <span class="spec-value">Signal Processing, Statistical Parameter Estimation</span>
+                                    <span class="spec-label">Modality</span>
+                                    <span class="spec-value">Scanning Electron Microscopy (SEM)</span>
                                 </div>
                                 <div class="spec-row">
-                                    <span class="spec-label">Application</span>
-                                    <span class="spec-value">Scanning Electron &amp; Focused-Ion Beam Microscopy</span>
+                                    <span class="spec-label">Tools &amp; Methods</span>
+                                    <span class="spec-value">MATLAB, Python, FRI, Peak Detection, CLEAN Pursuit</span>
                                 </div>
                             </div>
                             <div class="sidebar-actions">
                                 <span class="badge-status-pill" style="width: 100%; justify-content: center; padding: 0.65rem 1rem;">
                                     <span class="status-pulse"></span>
-                                    <span>Active Research &bull; In Progress</span>
+                                    <span>Active Research &bull; Code Private</span>
                                 </span>
                                 <a href="../resumes/resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
                                     <span>View Resume (PDF)</span>
@@ -209,13 +238,48 @@
                         </div>
                     </div>
 
-                    <!-- Placeholder Image Box -->
-                    <div class="placeholder-media-card">
-                        <div class="placeholder-media-icon">&#128247;</div>
-                        <div class="placeholder-media-title">[Placeholder: Add SEM / MATLAB Plots]</div>
-                        <p class="placeholder-media-desc">
-                            Drop MATLAB annihilation filter root plots, singular value decay curves, or SEM scan comparison images here.
-                        </p>
+                    <!-- Media Card 1: Synthetic FRI Sub-Nyquist Recovery -->
+                    <div class="sidebar-card">
+                        <div class="sidebar-media-header">
+                            <span>Synthetic Benchmark &bull; Sub-Nyquist FRI</span>
+                        </div>
+                        <div class="sidebar-image-container">
+                            <img src="../Images/stir/synthetic_fri_recovery.png" alt="Synthetic benchmark showing Dirichlet low-pass filtering, sub-Nyquist sampling, and FRI impulse recovery" class="fit-contain">
+                        </div>
+                        <div class="sidebar-caption">
+                            <strong>Figure 1:</strong> Synthetic example illustrating Dirichlet-kernel filtering, uniform sub-Nyquist sampling (<em>N</em> = 2<em>K</em> + 1), and Cadzow-denoised FRI impulse recovery on normalized unitless data.
+                        </div>
+                    </div>
+
+                    <!-- Media Card 2: Synthetic Peak Decomposition & LTI Diagnostic -->
+                    <div class="sidebar-card">
+                        <div class="sidebar-media-header">
+                            <span>Synthetic Diagnostic &bull; Peak Widths &amp; LTI</span>
+                        </div>
+                        <div class="sidebar-image-container">
+                            <img src="../Images/stir/synthetic_fwhm_peak_model.png" alt="Synthetic pulse decomposition with FWHM annotation and LTI vs quasi-LTI width-amplitude diagnostic plot" class="fit-contain">
+                        </div>
+                        <div class="sidebar-caption">
+                            <strong>Figure 2:</strong> Synthetic demonstration of CLEAN residual peak separation, sub-sample FWHM extraction, and LTI vs. quasi-LTI broadening diagnostics (normalized axes; experimental lab data omitted).
+                        </div>
+                    </div>
+
+                    <!-- References Card (IEEE Format) -->
+                    <div class="sidebar-card" id="references">
+                        <div class="sidebar-quick-specs">
+                            <h3 class="sidebar-specs-title">References</h3>
+                            <div class="reference-item" id="ref-1">
+                                <span class="reference-number">[1]</span>
+                                <div class="reference-content">
+                                    T. Blu, P.-L. Dragotti, M. Vetterli, P. Marziliano, and L. Coulot, &ldquo;Sparse Sampling of Signal Innovations,&rdquo; <em>IEEE Signal Processing Magazine</em>, vol. 25, no. 2, pp. 31&ndash;40, Mar. 2008.
+                                    <div class="reference-link-wrap">
+                                        <a href="https://ieeexplore.ieee.org/document/4472241" target="_blank" rel="noopener noreferrer" class="reference-link">
+                                            <span>IEEE Xplore (Doc #4472241) &rarr;</span>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
                     </div>
 
                 </aside>
@@ -242,5 +306,7 @@
             </div>
         </div>
     </footer>
+
+    <script src="../script.js"></script>
 </body>
 </html>
