@@ -5,12 +5,24 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Experience | Jiaxing Wang</title>
     <meta name="description" content="My internships, undergraduate research, teaching assistantships, and design team leadership.">
+    <meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
+    <meta name="googlebot" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
+    <link rel="canonical" href="https://itsnotjiaching.github.io/experience.html">
+    <link rel="alternate" type="application/json" title="Portfolio Data Registry" href="data/portfolio.json">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Jiaxing Wang">
+    <meta property="og:title" content="Experience | Jiaxing Wang">
+    <meta property="og:description" content="Internships, undergraduate research, teaching assistantships, and engineering leadership.">
+    <meta property="og:url" content="https://itsnotjiaching.github.io/experience.html">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Experience | Jiaxing Wang">
+    <meta name="twitter:description" content="Internships, undergraduate research, teaching assistantships, and engineering leadership.">
     
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
     
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css?v=20261128-links2">
 </head>
 <body class="experience-page">
     <!-- Top Navigation -->
@@ -71,7 +83,12 @@
             <!-- 1. Work Experience & Internships -->
             <section class="exp-group" id="work">
                 <div class="exp-group-header">
-                    <div class="exp-group-icon">&#128188;</div>
+                    <div class="exp-group-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="22" height="22">
+                            <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                            <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+                        </svg>
+                    </div>
                     <div>
                         <h2 class="exp-group-title">Work Experience &amp; Internships</h2>
                     </div>
@@ -80,13 +97,18 @@
                 <div class="exp-cards-list">
                     
                     <!-- Con Edison -->
-                    <article class="exp-card" id="con-edison">
+                    <article class="exp-card" id="con-edison" data-exp="con-edison">
+                        <div class="card-meta">
+                            <div class="card-meta-left">
+                                <span class="category-tag tag-power">Energy &amp; Power Systems</span>
+                            </div>
+                            <span class="card-date-pill">Jan 2023 &ndash; Present</span>
+                        </div>
                         <div class="exp-card-header">
                             <div>
                                 <h3 class="exp-role">Engineering Assistant</h3>
                                 <div class="exp-company">Con Edison &bull; B/Q Regional Engineering &bull; Brooklyn, NY</div>
                             </div>
-                            <span class="exp-date-pill">Jan 2023 &ndash; Present</span>
                         </div>
                         <ul class="exp-bullets">
                             <li>
@@ -100,28 +122,34 @@
                             </li>
                         </ul>
                         <div class="tech-tags exp-tags">
+                            <span class="tech-tags-label">Tools</span>
                             <span class="tech-tag">Excel</span>
-                            <span class="tech-tag">Energy &amp; Power Systems</span>
                         </div>
                     </article>
 
                     <!-- BU Undergraduate Student Researcher -->
-                    <article class="exp-card" id="stir-lab">
+                    <article class="exp-card" id="stir-lab" data-exp="stir-lab">
+                        <div class="card-meta">
+                            <div class="card-meta-left">
+                                <span class="category-tag tag-signal-proc">Signal Processing</span>
+                            </div>
+                            <span class="card-date-pill">Feb 2026 &ndash; Present</span>
+                        </div>
                         <div class="exp-card-header">
                             <div>
                                 <h3 class="exp-role">Undergraduate Student Researcher</h3>
                                 <div class="exp-company">Boston University STIR Lab &bull; Boston, MA</div>
                             </div>
-                            <span class="exp-date-pill">Feb 2026 &ndash; Present</span>
                         </div>
                         <ul class="exp-bullets">
                             <li>
-                                Conducting SEM signal processing research in the Signal Transformation and Image Representation (STIR) Group under Prof. Vivek Goyal, building MATLAB sub-Nyquist finite rate of innovation (FRI) reconstruction, scan segmentation, and empirical LTI/FWHM diagnostics to guide peak-width and noise modeling.
+                                Conducting SEM signal processing research in the Signal Transformation and Image Representation (STIR) Group under Prof. Vivek Goyal, building MATLAB sub-Nyquist finite rate of innovation (FRI) reconstruction and empirical LTI/FWHM diagnostics to guide peak-width and noise modeling.
                             </li>
                         </ul>
                         <div class="tech-tags exp-tags">
+                            <span class="tech-tags-label">Tools</span>
                             <span class="tech-tag">MATLAB</span>
-                            <span class="tech-tag">Signal Processing</span>
+                            <span class="tech-tag">Python/PyTorch</span>
                         </div>
                         <div class="card-actions exp-actions">
                             <a href="projects/fri-sampling.html" class="btn btn-primary">
@@ -131,13 +159,18 @@
                     </article>
 
                     <!-- E-J Electric Installation Co. -->
-                    <article class="exp-card">
+                    <article class="exp-card" id="ej-electric" data-exp="ej-electric">
+                        <div class="card-meta">
+                            <div class="card-meta-left">
+                                <span class="category-tag tag-pm">Project Management</span>
+                            </div>
+                            <span class="card-date-pill">Dec 2025 &ndash; Jan 2026</span>
+                        </div>
                         <div class="exp-card-header">
                             <div>
                                 <h3 class="exp-role">Project Management Intern, Signal</h3>
                                 <div class="exp-company">E-J Electric Installation Co. &bull; Queens, NY</div>
                             </div>
-                            <span class="exp-date-pill">Dec 2025 &ndash; Jan 2026</span>
                         </div>
                         <ul class="exp-bullets">
                             <li>
@@ -148,19 +181,24 @@
                             </li>
                         </ul>
                         <div class="tech-tags exp-tags">
+                            <span class="tech-tags-label">Tools</span>
                             <span class="tech-tag">Excel</span>
-                            <span class="tech-tag">Project Management</span>
                         </div>
                     </article>
 
                     <!-- Teaching Assistant -->
-                    <article class="exp-card" id="teaching-assistant">
+                    <article class="exp-card" id="teaching-assistant" data-exp="teaching-assistant">
+                        <div class="card-meta">
+                            <div class="card-meta-left">
+                                <span class="category-tag tag-teaching">Teaching &amp; Education</span>
+                            </div>
+                            <span class="card-date-pill">Sep 2024 &ndash; Present</span>
+                        </div>
                         <div class="exp-card-header">
                             <div>
                                 <h3 class="exp-role">Undergraduate Teaching Assistant</h3>
                                 <div class="exp-company">Boston University &bull; Boston, MA</div>
                             </div>
-                            <span class="exp-date-pill">Sep 2024 &ndash; Present</span>
                         </div>
                         <ul class="exp-bullets">
                             <li>
@@ -176,9 +214,7 @@
                                 Conducted <strong>adaptive lab and code demo sessions</strong> by calibrating guidance depth to individual student comprehension.
                             </li>
                         </ul>
-                        <div class="tech-tags exp-tags">
-                            <span class="tech-tag">Teaching &amp; Education</span>
-                        </div>
+                        <div class="tech-tags exp-tags is-hidden"></div>
                     </article>
 
                 </div>
@@ -187,7 +223,14 @@
             <!-- 2. Clubs -->
             <section class="exp-group" id="clubs">
                 <div class="exp-group-header">
-                    <div class="exp-group-icon">&#128101;</div>
+                    <div class="exp-group-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="22" height="22">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                            <circle cx="9" cy="7" r="4"></circle>
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                        </svg>
+                    </div>
                     <div>
                         <h2 class="exp-group-title">Clubs</h2>
                     </div>
@@ -196,13 +239,18 @@
                 <div class="exp-cards-list">
                     
                     <!-- MIT Science Bowl -->
-                    <article class="exp-card" id="mit-science-bowl">
+                    <article class="exp-card" id="mit-science-bowl" data-exp="mit-science-bowl">
+                        <div class="card-meta">
+                            <div class="card-meta-left">
+                                <span class="category-tag tag-teaching">Teaching &amp; Education</span>
+                            </div>
+                            <span class="card-date-pill">Oct 2023 &ndash; Present</span>
+                        </div>
                         <div class="exp-card-header">
                             <div>
                                 <h3 class="exp-role">External Logistics Chair</h3>
                                 <div class="exp-company">MIT Science Bowl &bull; Cambridge, MA</div>
                             </div>
-                            <span class="exp-date-pill">Oct 2023 &ndash; Present</span>
                         </div>
                         <ul class="exp-bullets">
                             <li>
@@ -216,7 +264,8 @@
                             </li>
                         </ul>
                         <div class="tech-tags exp-tags">
-                            <span class="tech-tag">Teaching &amp; Education</span>
+                            <span class="tech-tags-label">Tools</span>
+                            <span class="tech-tag">Excel</span>
                         </div>
                         <div class="card-actions exp-actions">
                             <a href="https://www.mitsciencebowl.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
@@ -226,13 +275,18 @@
                     </article>
 
                     <!-- BU Terrier Motorsport -->
-                    <article class="exp-card">
+                    <article class="exp-card" id="bu-terrier-motorsport" data-exp="bu-terrier-motorsport">
+                        <div class="card-meta">
+                            <div class="card-meta-left">
+                                <span class="category-tag tag-hardware">Hardware</span>
+                            </div>
+                            <span class="card-date-pill">Sep 2023 &ndash; Dec 2024</span>
+                        </div>
                         <div class="exp-card-header">
                             <div>
                                 <h3 class="exp-role">Electrical Hardware Engineer &bull; GLV Safety</h3>
                                 <div class="exp-company">BU Terrier Motorsport &bull; Boston, MA</div>
                             </div>
-                            <span class="exp-date-pill">Sep 2023 &ndash; Dec 2024</span>
                         </div>
                         <ul class="exp-bullets">
                             <li>
@@ -240,8 +294,8 @@
                             </li>
                         </ul>
                         <div class="tech-tags exp-tags">
+                            <span class="tech-tags-label">Tools</span>
                             <span class="tech-tag">KiCAD</span>
-                            <span class="tech-tag">Hardware</span>
                         </div>
                         <div class="card-actions exp-actions">
                             <a href="projects.html#electric-car-latches" class="btn btn-primary">
@@ -254,7 +308,7 @@
             </section>
 
             <!-- Empty state when filter yields no matches -->
-            <div class="no-results" id="expNoResults" style="display: none;">
+            <div class="no-results is-hidden" id="expNoResults">
                 <p class="no-results-title">No experience entries matched this filter.</p>
                 <p class="no-results-text">Select "All" to view every role, or see projects using this tool.</p>
                 <div class="no-results-actions">
@@ -283,11 +337,12 @@
                     <span class="footer-sep">&bull;</span>
                     <a href="mailto:jwang2351@gmail.com" class="footer-link">jwang2351@gmail.com</a>
                 </div>
-                <p class="footer-updated">Last updated: Nov 27, 2026</p>
+                <p class="footer-updated">Last updated Nov 28, 2026</p>
             </div>
         </div>
     </footer>
 
-    <script src="script.js"></script>
+    <script src="data/portfolio.js?v=20261128-links2"></script>
+    <script src="script.js?v=20261128-links2"></script>
 </body>
 </html>
