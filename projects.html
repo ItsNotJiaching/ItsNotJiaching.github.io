@@ -19,7 +19,7 @@
         <div class="container header-container">
             <div class="brand-group">
                 <a href="index.html" class="brand-name">Jiaxing Wang</a>
-                <span class="brand-badge">Boston University &bull; Computer Engineering</span>
+                <span class="brand-badge">ECE &rsquo;27 @ BU</span>
             </div>
             
             <nav class="nav-links" aria-label="Main Navigation">
@@ -41,7 +41,7 @@
                     </svg>
                     <span>Resume</span>
                 </a>
-                <a href="mailto:jiaxingw@bu.edu" class="nav-link btn-contact" title="Send Email">
+                <a href="mailto:jwang2351@gmail.com" class="nav-link btn-contact" title="Send Email">
                     <span>Contact</span>
                 </a>
             </nav>
@@ -54,7 +54,7 @@
             <div class="container">
                 <h1 class="hero-title">Projects</h1>
                 <p class="hero-subtitle">
-                    My past engineering work spans many ECE disciplines: digital VLSI, signal processing, high-performance programming, deep learning, and software engineering. Click on any project for full details, and filter for projects by skill.
+                    My past engineering work spans many ECE disciplines: digital VLSI, signal processing, high-performance programming, deep learning, and software engineering. Click on any project for full details, and filter for projects by skill or subject.
                 </p>
 
                 <!-- Consolidated Skill Filter Sections (populated from unified SKILL_GROUPS in script.js) -->
@@ -69,414 +69,413 @@
         <!-- Projects Grid Section -->
         <section class="projects-section">
             <div class="container">
-                <div class="projects-grid" id="projectsGrid">
+                <div class="projects-tiers">
 
-                    <!-- 1. STIR Lab SEM Signal Modeling (Signal Processing & Statistics) -->
-                    <article class="project-card" data-category="signal-processing">
-                        <a href="projects/fri-sampling.html" class="card-media" title="View STIR Lab SEM Signal Modeling Details">
-                            <img src="./Images/stir/synthetic_fri_recovery.png" alt="Synthetic sub-Nyquist FRI sampling and impulse recovery example" loading="lazy">
-                        </a>
-                        <div class="card-content">
-                            <div class="card-meta">
-                                <span class="category-tag tag-signal-proc">Signal Processing &amp; Statistics</span>
-                                <span class="context-label">STIR Lab &bull; Boston University</span>
-                            </div>
-                            <h2 class="card-title">
-                                <a href="projects/fri-sampling.html">SEM Signal Modeling: FRI &amp; Peak Detection</a>
-                            </h2>
-                            <p class="card-desc">
-                                Built MATLAB signal processing pipelines to analyze scanning electron microscopy (SEM) waveforms using finite rate of innovation (FRI) sampling and peak modeling.
-                            </p>
-                            <ul class="card-bullets">
-                                <li>Implemented <strong>Cadzow-denoised FRI reconstruction</strong> and block-windowed sub-Nyquist sampling to evaluate continuous-domain event recovery.</li>
-                                <li>Tested <strong>LTI assumptions</strong> via FWHM width diagnostics and residual deconvolution, guiding a pivot toward direct <strong>peak detection</strong> and physical width/noise modeling.</li>
-                            </ul>
-                            <div class="tech-tags">
-                                <span class="tech-tag">MATLAB</span>
-                                <span class="tech-tag">Python/PyTorch</span>
-                                <span class="tech-tag">Signal Processing</span>
-                            </div>
-                            <div class="card-actions">
-                                <a href="projects/fri-sampling.html" class="btn btn-primary">
-                                    <span>Project Details &rarr;</span>
-                                </a>
-                                <span class="badge-status-pill">
-                                    <span class="status-pulse"></span>
-                                    <span>Active Research &bull; Code Private</span>
-                                </span>
-                            </div>
+                    <!-- Tier 1: Featured Projects -->
+                    <section class="projects-tier" id="featuredProjectsTier" aria-labelledby="featuredProjectsHeading">
+                        <div class="projects-tier-header">
+                            <h2 class="projects-tier-title" id="featuredProjectsHeading">Featured Projects</h2>
+                            <span class="projects-tier-subtitle">Click for More Details!</span>
                         </div>
-                    </article>
+                        <div class="projects-grid" id="featuredProjectsGrid">
 
-                    <!-- 2. Configurable CAM/SRAM Memory Design -->
-                    <article class="project-card" data-category="hardware">
-                        <a href="projects/cam-sram.html" class="card-media" title="View CAM/SRAM Memory Details">
-                            <img src="./Images/ec571/cam_sram_example.png" alt="Configurable CAM/SRAM hybrid memory architecture layout" loading="lazy">
-                        </a>
-                        <div class="card-content">
-                            <div class="card-meta">
-                                <span class="category-tag tag-hardware">Hardware &amp; Embedded</span>
-                                <span class="context-label">EC571 &bull; Advanced VLSI Design</span>
-                            </div>
-                            <h2 class="card-title">
-                                <a href="projects/cam-sram.html">Configurable CAM/SRAM Memory Design</a>
-                            </h2>
-                            <p class="card-desc">
-                                Implemented configurable memory in <strong>Cadence Virtuoso</strong> enabling content-addressable memory search and in-place logic operations using standard 6T SRAM memory cells.
-                            </p>
-                            <ul class="card-bullets">
-                                <li>Built a 4-bit <strong>configurable CAM/SRAM memory</strong> layout consisting of a 4&times;4 6T SRAM array, sense amplifiers, and buffers.</li>
-                                <li>Simulated <strong>transistor-level memory</strong> circuits, debugging testbenches and analyzing how <strong>PMOS/NMOS strength ratios</strong> affect performance.</li>
-                            </ul>
-                            <div class="tech-tags">
-                                <span class="tech-tag">Cadence Virtuoso</span>
-                                <span class="tech-tag">Hardware</span>
-                                <span class="tech-tag">Logic Design</span>
-                                <span class="tech-tag">Computer Architecture</span>
-                            </div>
-                            <div class="card-actions">
-                                <a href="projects/cam-sram.html" class="btn btn-primary">
-                                    <span>Project Details &rarr;</span>
+                            <!-- 1. Configurable CAM/SRAM Memory Design -->
+                            <article class="project-card project-card-featured" id="cam-sram" data-project="cam-sram">
+                                <a href="projects/cam-sram.html" class="card-media" title="View CAM/SRAM Memory Details">
+                                    <span class="featured-badge">&#9733; Featured</span>
+                                    <img src="./Images/ec571/cam_sram_example.png" alt="Configurable CAM/SRAM hybrid memory architecture layout" loading="lazy">
                                 </a>
-                                <a href="https://github.com/ItsNotJiaching/ItsNotJiaching/tree/main/EC571%20Configurable%20CAM_SRAM" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
-                                    <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" width="15" height="15" aria-hidden="true">
-                                        <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
+                                <div class="card-content">
+                                    <div class="card-meta">
+                                        <div class="card-meta-left">
+                                        <span class="category-tag tag-arch">Computer Architecture &amp; Logic Design</span>
+                                        </div>
+                                        <span class="card-date-pill">Apr 2026</span>
+                                    </div>
+                                    <h2 class="card-title">
+                                        <a href="projects/cam-sram.html">Configurable CAM/SRAM Memory Design</a>
+                                    </h2>
+                                    <p class="card-desc">
+                                        Implemented configurable memory in <strong>Cadence Virtuoso</strong> enabling content-addressable memory search and in-place logic operations using standard 6T SRAM memory cells.
+                                    </p>
+                                    <ul class="card-bullets">
+                                        <li>Built a 4-bit <strong>configurable CAM/SRAM memory</strong> layout consisting of a 4&times;4 6T SRAM array, sense amplifiers, and buffers.</li>
+                                        <li>Simulated <strong>transistor-level memory</strong> circuits, debugging testbenches and analyzing how <strong>PMOS/NMOS strength ratios</strong> affect performance.</li>
+                                    </ul>
+                                    <div class="tech-tags">
+                                        <span class="tech-tags-label">Tools</span>
+                                        <span class="tech-tag">Cadence Virtuoso</span>
+                                    </div>
+                                    <div class="card-actions">
+                                        <a href="projects/cam-sram.html" class="btn btn-primary">
+                                            <span>Project Details &rarr;</span>
+                                        </a>
+                                        <a href="https://github.com/ItsNotJiaching/ItsNotJiaching/tree/main/EC571%20Configurable%20CAM_SRAM" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                                            <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" width="15" height="15" aria-hidden="true">
+                                                <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
+                                            </svg>
+                                            <span>Slides</span>
+                                        </a>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <!-- 2. STIR Lab SEM Signal Modeling -->
+                            <article class="project-card project-card-featured" id="fri-sampling" data-project="fri-sampling">
+                                <a href="projects/fri-sampling.html" class="card-media" title="View STIR Lab SEM Signal Modeling Details">
+                                    <span class="featured-badge">&#9733; Featured</span>
+                                    <img src="./Images/stir/synthetic_fri_recovery.png" alt="Synthetic sub-Nyquist FRI sampling and impulse recovery example" loading="lazy">
+                                </a>
+                                <div class="card-content">
+                                    <div class="card-meta">
+                                        <div class="card-meta-left">
+                                        <span class="category-tag tag-signal-proc">Signal Processing</span>
+                                        </div>
+                                        <span class="card-date-pill">Feb 2026 &ndash; Present</span>
+                                    </div>
+                                    <h2 class="card-title">
+                                        <a href="projects/fri-sampling.html">SEM Signal Modeling</a>
+                                    </h2>
+                                    <p class="card-desc">
+                                        Built MATLAB signal processing pipelines to analyze scanning electron microscopy (SEM) waveforms using finite rate of innovation (FRI) sampling and peak detection modeling.
+                                    </p>
+                                    <ul class="card-bullets">
+                                        <li>Implemented sub-Nyquist <strong>finite rate of innovation (FRI) reconstruction</strong> to model and recover Dirac-like signals.</li>
+                                        <li>Tested LTI assumptions via peak detection and FWHM width diagnostics.</li>
+                                    </ul>
+                                    <div class="tech-tags">
+                                        <span class="tech-tags-label">Tools</span>
+                                        <span class="tech-tag">MATLAB</span>
+                                        <span class="tech-tag">Python/PyTorch</span>
+                                    </div>
+                                    <div class="card-actions">
+                                        <a href="projects/fri-sampling.html" class="btn btn-primary">
+                                            <span>Project Details &rarr;</span>
+                                        </a>
+                                        <span class="badge-status-pill">
+                                            <span class="status-pulse"></span>
+                                            <span>Active Research &bull; Code Private</span>
+                                        </span>
+                                    </div>
+                                </div>
+                            </article>
+
+                        </div>
+                    </section>
+
+                    <!-- Tier 2: More Projects (Chronological) -->
+                    <section class="projects-tier" id="moreProjectsTier" aria-labelledby="moreProjectsHeading">
+                        <div class="projects-tier-header">
+                            <div>
+                                <h2 class="projects-tier-title" id="moreProjectsHeading">More Projects</h2>
+                                <p class="projects-tier-note">Note: Full write-ups are currently being worked on!</p>
+                            </div>
+                            <span class="projects-tier-subtitle">Sorted Most Recent &rarr; Oldest</span>
+                        </div>
+                        <div class="projects-grid" id="moreProjectsGrid">
+
+                            <!-- 1. AC Power Flow Solver -->
+                            <article class="project-card" id="ac-power-flow" data-project="ac-power-flow">
+                                <div class="card-media card-media-illus">
+                                    <div class="illus-badge">Power Grid Simulation &bull; 5-Bus Network</div>
+                                    <svg class="illus-art" viewBox="0 0 360 180" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                        <rect width="360" height="180" fill="#f8fafc"/>
+                                        <!-- Transmission Grid Lines -->
+                                        <line x1="60" y1="50" x2="180" y2="35" stroke="#94a3b8" stroke-width="2"/>
+                                        <line x1="180" y1="35" x2="300" y2="60" stroke="#94a3b8" stroke-width="2"/>
+                                        <line x1="60" y1="50" x2="100" y2="135" stroke="#94a3b8" stroke-width="2"/>
+                                        <line x1="180" y1="35" x2="250" y2="135" stroke="#94a3b8" stroke-width="2"/>
+                                        <line x1="100" y1="135" x2="250" y2="135" stroke="#94a3b8" stroke-width="2"/>
+                                        <line x1="250" y1="135" x2="300" y2="60" stroke="#94a3b8" stroke-width="2"/>
+
+                                        <!-- Bus Nodes -->
+                                        <circle cx="60" cy="50" r="16" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+                                        <text x="60" y="54" font-family="JetBrains Mono, monospace" font-size="10" fill="#1d4ed8" text-anchor="middle" font-weight="700">Bus 1</text>
+
+                                        <circle cx="180" cy="35" r="16" fill="#f0fdf4" stroke="#16a34a" stroke-width="2"/>
+                                        <text x="180" y="39" font-family="JetBrains Mono, monospace" font-size="10" fill="#15803d" text-anchor="middle" font-weight="700">Bus 2</text>
+
+                                        <circle cx="300" cy="60" r="16" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+                                        <text x="300" y="64" font-family="JetBrains Mono, monospace" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="700">Bus 3</text>
+
+                                        <circle cx="100" cy="135" r="16" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+                                        <text x="100" y="139" font-family="JetBrains Mono, monospace" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="700">Bus 4</text>
+
+                                        <circle cx="250" cy="135" r="16" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+                                        <text x="250" y="139" font-family="JetBrains Mono, monospace" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="700">Bus 5</text>
                                     </svg>
-                                    <span>Slides</span>
-                                </a>
-                            </div>
+                                </div>
+                                <div class="card-content">
+                                    <div class="card-meta">
+                                        <div class="card-meta-left">
+                                        <span class="category-tag tag-power">Energy &amp; Power Systems</span>
+                                        <span class="category-tag tag-software">Software</span>
+                                        </div>
+                                        <span class="card-date-pill">Oct 2026</span>
+                                    </div>
+                                    <h2 class="card-title">AC Power Flow Solver</h2>
+                                    <p class="card-desc">
+                                        Implemented fixed-point and Newton-Raphson AC power flow solvers in MATLAB for a 5-bus network, building admittance matrices from &pi;-model line data in polar form.
+                                    </p>
+                                    <ul class="card-bullets">
+                                        <li>Constructed nodal admittance matrices from transmission line parameters in polar form for multi-bus electrical power networks.</li>
+                                        <li>Benchmarked solver performance: <strong>Newton-Raphson converged in 4 iterations</strong> versus 12 for fixed-point to a 10<sup>&minus;8</sup> pu mismatch threshold.</li>
+                                    </ul>
+                                    <div class="tech-tags">
+                                        <span class="tech-tags-label">Tools</span>
+                                        <span class="tech-tag">MATLAB</span>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <!-- 2. Dense Systems of Linear Equations Solver -->
+                            <article class="project-card" id="dense-solver" data-project="dense-solver">
+                                <div class="card-media">
+                                    <img src="./Images/dense_sole_speedup.png" alt="Dense LU solver GPU benchmark and speedup comparison" loading="lazy">
+                                </div>
+                                <div class="card-content">
+                                    <div class="card-meta">
+                                        <div class="card-meta-left">
+                                        <span class="category-tag tag-ai-hpc">HPC &amp; AI</span>
+                                        <span class="category-tag tag-software">Software</span>
+                                        </div>
+                                        <span class="card-date-pill">Apr 2026</span>
+                                    </div>
+                                    <h2 class="card-title">Dense Systems of Linear Equations Solver</h2>
+                                    <p class="card-desc">
+                                        Applied parallel computing principles to solve dense linear equation systems, combining multi-threading, GPU parallelism, and cache blocking to achieve computational gains.
+                                    </p>
+                                    <ul class="card-bullets">
+                                        <li>Applied multiple high performance programming principles: <strong>blocking, AVX vectorization, OpenMP CPU parallelism, NVIDIA CUDA GPU parallelism</strong></li>
+                                        <li>Implemented parallel matrix algorithms utilizing <strong>CUDA</strong> for high-throughput GPU kernel computation, delivering up to <strong>20&times; speedup</strong> over the serial baseline.</li>
+                                    </ul>
+                                    <div class="tech-tags">
+                                        <span class="tech-tags-label">Tools</span>
+                                        <span class="tech-tag">C/C++</span>
+                                        <span class="tech-tag">CUDA</span>
+                                    </div>
+                                    <div class="card-actions">
+                                        <a href="https://github.com/ItsNotJiaching/DenseSoLE-EC527" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                                            <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" width="15" height="15" aria-hidden="true">
+                                                <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
+                                            </svg>
+                                            <span>Code</span>
+                                        </a>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <!-- 3. Deep Learning Audio Denoising -->
+                            <article class="project-card" id="audio-denoising" data-project="audio-denoising">
+                                <div class="card-media">
+                                    <img src="./Images/audio_denoising_waveform.png" alt="Deep learning speech denoising audio waveform and spectrogram comparison" loading="lazy">
+                                </div>
+                                <div class="card-content">
+                                    <div class="card-meta">
+                                        <div class="card-meta-left">
+                                        <span class="category-tag tag-ai-hpc">HPC &amp; AI</span>
+                                        <span class="category-tag tag-signal-proc">Signal Processing</span>
+                                        <span class="category-tag tag-software">Software</span>
+                                        </div>
+                                        <span class="card-date-pill">Mar 2026 &ndash; Apr 2026</span>
+                                    </div>
+                                    <h2 class="card-title">Deep Learning Audio Denoising</h2>
+                                    <p class="card-desc">
+                                        Engineered a hybrid deep learning model to separate background environmental noise from human speech in raw audio.
+                                    </p>
+                                    <ul class="card-bullets">
+                                        <li>Formulated a hybrid architecture fusing DeltaNet linear attention with self-attention layers to capture multi-scale acoustic features efficiently.</li>
+                                        <li><strong>Surpassed traditional DSP noise-cancellation baselines</strong> in perceptual speech quality, SNR, and clarity metrics.</li>
+                                    </ul>
+                                    <div class="tech-tags">
+                                        <span class="tech-tags-label">Tools</span>
+                                        <span class="tech-tag">Python/PyTorch</span>
+                                    </div>
+                                    <div class="card-actions">
+                                        <a href="https://github.com/tamerlanbaimurat/denoiseaudio-EC523" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                                            <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" width="15" height="15" aria-hidden="true">
+                                                <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
+                                            </svg>
+                                            <span>Repo</span>
+                                        </a>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <!-- 4. Playable FPGA Pong Game -->
+                            <article class="project-card" id="fpga-pong" data-project="fpga-pong">
+                                <div class="card-media">
+                                    <img src="./Images/pong_preview.png" alt="FPGA board connected to monitor running real-time Pong game over VGA" loading="lazy">
+                                </div>
+                                <div class="card-content">
+                                    <div class="card-meta">
+                                        <div class="card-meta-left">
+                                        <span class="category-tag tag-arch">Computer Architecture &amp; Logic Design</span>
+                                        </div>
+                                        <span class="card-date-pill">Nov 2024 &ndash; Dec 2024</span>
+                                    </div>
+                                    <h2 class="card-title">Playable FPGA Pong Game</h2>
+                                    <p class="card-desc">
+                                        Programmed a fully functional version of Pong from scratch in Verilog HDL, controlling core game state logic, paddle movements, and 60Hz VGA display outputs directly on FPGA hardware.
+                                    </p>
+                                    <ul class="card-bullets">
+                                        <li>Engineered <strong>ball trajectory reflection and paddle physics</strong> in Verilog.</li>
+                                        <li>Synthesized pixel-clock synchronization timing for smooth VGA 640&times;480 video output and mapped tactile push-button user controls.</li>
+                                    </ul>
+                                    <div class="tech-tags">
+                                        <span class="tech-tags-label">Tools</span>
+                                        <span class="tech-tag">Verilog</span>
+                                    </div>
+                                    <div class="card-actions">
+                                        <a href="https://www.youtube.com/watch?v=2BDRZRhYs44" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                                            <svg class="btn-icon text-red" viewBox="0 0 24 24" fill="currentColor" width="15" height="15" aria-hidden="true">
+                                                <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+                                            </svg>
+                                            <span>Demo</span>
+                                        </a>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <!-- 5. Pixelshop - Image Filter Web App -->
+                            <article class="project-card" id="pixelshop" data-project="pixelshop">
+                                <div class="card-media">
+                                    <img src="./Images/pixelshop_preview.png" alt="Pixelshop web application interface with image filtering canvas" loading="lazy">
+                                </div>
+                                <div class="card-content">
+                                    <div class="card-meta">
+                                        <div class="card-meta-left">
+                                        <span class="category-tag tag-software">Software</span>
+                                        </div>
+                                        <span class="card-date-pill">Nov 2024 &ndash; Dec 2024</span>
+                                    </div>
+                                    <h2 class="card-title">Pixelshop: Image Filter Web App</h2>
+                                    <p class="card-desc">
+                                        An interactive browser-based image editing tool providing fast pixel-level recoloring, scaling, and blurring built using vanilla web technologies.
+                                    </p>
+                                    <ul class="card-bullets">
+                                        <li><strong>Led a team of six software engineers</strong>, driving feature planning, milestone scheduling, code reviews, and git branching.</li>
+                                        <li>Implemented responsive canvas resizing and image filters such as <strong>grayscale matrix averaging</strong> and <strong>spatial neighborhood blurring</strong>.</li>
+                                    </ul>
+                                    <div class="tech-tags">
+                                        <span class="tech-tags-label">Tools</span>
+                                        <span class="tech-tag">JS/HTML/CSS</span>
+                                    </div>
+                                    <div class="card-actions">
+                                        <a href="https://agile.bu.edu/gitlab/ec327-public-projects/2024/group-6" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                                            <span>GitLab</span>
+                                        </a>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <!-- 6. Retro Doorbell -->
+                            <article class="project-card" id="retro-doorbell" data-project="retro-doorbell">
+                                <div class="card-media">
+                                    <img src="./Images/doorbell_preview.png" alt="Wireless sensor unit and striking chime mechanism for Retro Doorbell" loading="lazy">
+                                </div>
+                                <div class="card-content">
+                                    <div class="card-meta">
+                                        <div class="card-meta-left">
+                                        <span class="category-tag tag-embedded">Embedded Systems</span>
+                                        <span class="category-tag tag-hardware">Hardware</span>
+                                        </div>
+                                        <span class="card-date-pill">Sep 2024 &ndash; Dec 2024</span>
+                                    </div>
+                                    <h2 class="card-title">Retro Mechanical Doorbell</h2>
+                                    <p class="card-desc">
+                                        Engineered an electromechanical doorbell uniting contactless sensing with an automated servo striker and acoustic chime.
+                                    </p>
+                                    <ul class="card-bullets">
+                                        <li>Constructed a battery-powered <strong>wireless sensor unit</strong> equipped with proximity detection to register approaching visitors.</li>
+                                        <li>Fabricated custom housing with laser-cut plywood &amp; acrylic.</li>
+                                        <li>Programmed Arduino firmware to trigger an electromechanical striking mechanism.</li>
+                                    </ul>
+                                    <div class="tech-tags">
+                                        <span class="tech-tags-label">Tools</span>
+                                        <span class="tech-tag">Arduino</span>
+                                        <span class="tech-tag">C/C++</span>
+                                    </div>
+                                    <div class="card-actions">
+                                        <a href="https://www.youtube.com/watch?v=-Epjl-1ob7k" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                                            <svg class="btn-icon text-red" viewBox="0 0 24 24" fill="currentColor" width="15" height="15" aria-hidden="true">
+                                                <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+                                            </svg>
+                                            <span>Demo</span>
+                                        </a>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <!-- 7. Electric Car Safety Latches -->
+                            <article class="project-card" id="electric-car-latches" data-project="electric-car-latches">
+                                <div class="card-media">
+                                    <img src="./Images/latches_preview.png" alt="KiCad PCB layout of electric racecar safety latch boards" loading="lazy">
+                                </div>
+                                <div class="card-content">
+                                    <div class="card-meta">
+                                        <div class="card-meta-left">
+                                        <span class="category-tag tag-hardware">Hardware</span>
+                                        </div>
+                                        <span class="card-date-pill">Sep 2023 &ndash; Dec 2024</span>
+                                    </div>
+                                    <h2 class="card-title">Electric Racecar Safety Latches</h2>
+                                    <p class="card-desc">
+                                        Designed and assembled two custom PCBs serving as electromechanical safety latches for the Ground Low-Voltage (GLV) system of Boston University's electric formula racecar.
+                                    </p>
+                                    <ul class="card-bullets">
+                                        <li>Benchmarked and engineered AMS/IMD latch boards compliant with strict <strong>Formula Hybrid+Electric rules</strong>.</li>
+                                        <li>Routed 2-layer schematics in <strong>KiCad</strong>, oversaw manufacturing, and soldered/bench-tested boards to verify functionality.</li>
+                                    </ul>
+                                    <div class="tech-tags">
+                                        <span class="tech-tags-label">Tools</span>
+                                        <span class="tech-tag">KiCAD</span>
+                                    </div>
+                                    <div class="card-actions">
+                                        <a href="https://github.com/ItsNotJiaching/ItsNotJiaching/tree/main/AMS-IMD%20Latch%20Redesign%20F24" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                                            <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" width="15" height="15" aria-hidden="true">
+                                                <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
+                                            </svg>
+                                            <span>KiCad</span>
+                                        </a>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <!-- 8. Truss Simulation & Analysis Program -->
+                            <article class="project-card" id="truss-analysis" data-project="truss-analysis">
+                                <div class="card-media">
+                                    <img src="./Images/truss_preview.png" alt="MATLAB plot of truss geometric configurations and member stress simulations" loading="lazy">
+                                </div>
+                                <div class="card-content">
+                                    <div class="card-meta">
+                                        <div class="card-meta-left">
+                                        <span class="category-tag tag-software">Software</span>
+                                        </div>
+                                        <span class="card-date-pill">Apr 2024</span>
+                                    </div>
+                                    <h2 class="card-title">Truss Simulation &amp; Stress Analysis</h2>
+                                    <p class="card-desc">
+                                        Developed a custom MATLAB simulation program to model internal member stresses, compute critical buckling thresholds, and optimize the load-to-weight ratio of an acrylic truss.
+                                    </p>
+                                    <ul class="card-bullets">
+                                        <li>Formulated matrix equilibrium equations in <strong>MATLAB</strong> to simulate tensional forces and determine the critical buckling member.</li>
+                                        <li>Optimized truss geometry and verified strength via physical fabrication, achieving a load capacity <strong>50% above requirement</strong>.</li>
+                                    </ul>
+                                    <div class="tech-tags">
+                                        <span class="tech-tags-label">Tools</span>
+                                        <span class="tech-tag">MATLAB</span>
+                                    </div>
+                                    <div class="card-actions">
+                                        <a href="https://github.com/ItsNotJiaching/ItsNotJiaching/tree/main/EK301%20Truss%20Analysis%20Program" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                                            <span>MATLAB</span>
+                                        </a>
+                                    </div>
+                                </div>
+                            </article>
+
                         </div>
-                    </article>
-
-                    <!-- 3. Dense Systems of Linear Equations Solver -->
-                    <article class="project-card" data-category="ai-hpc">
-                        <a href="projects/dense-solver.html" class="card-media" title="View Dense Solver Details">
-                            <img src="./Images/dense_sole_speedup.png" alt="Dense LU solver GPU benchmark and speedup comparison" loading="lazy">
-                        </a>
-                        <div class="card-content">
-                            <div class="card-meta">
-                                <span class="category-tag tag-ai-hpc">AI &amp; HPC</span>
-                                <span class="context-label">EC527 &bull; High-Performance Programming</span>
-                            </div>
-                            <h2 class="card-title">
-                                <a href="projects/dense-solver.html">Dense Systems of Linear Equations Solver</a>
-                            </h2>
-                            <p class="card-desc">
-                                Applied parallel computing principles to solve dense linear equation systems, combining multi-threading, GPU parallelism, and cache blocking to achieve massive computational gains.
-                            </p>
-                            <ul class="card-bullets">
-                                <li>Implemented parallel matrix algorithms utilizing <strong>OpenMP multi-threading</strong> and <strong>NVIDIA CUDA</strong> for high-throughput GPU kernel computation.</li>
-                                <li>Optimized memory hierarchy with <strong>cache blocking</strong> and matrix tiling, delivering up to <strong>20&times; speedup</strong> over the optimized serial baseline.</li>
-                            </ul>
-                            <div class="tech-tags">
-                                <span class="tech-tag">C/C++</span>
-                                <span class="tech-tag">CUDA</span>
-                                <span class="tech-tag">HPC &amp; AI</span>
-                                <span class="tech-tag">Software</span>
-                            </div>
-                            <div class="card-actions">
-                                <a href="projects/dense-solver.html" class="btn btn-primary">
-                                    <span>Project Details &rarr;</span>
-                                </a>
-                                <a href="https://github.com/ItsNotJiaching/DenseSoLE-EC527" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
-                                    <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" width="15" height="15" aria-hidden="true">
-                                        <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
-                                    </svg>
-                                    <span>Code</span>
-                                </a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <!-- 4. Deep Learning Audio Denoising -->
-                    <article class="project-card" data-category="ai-hpc">
-                        <a href="projects/audio-denoising.html" class="card-media" title="View Audio Denoising Details">
-                            <img src="./Images/audio_denoising_waveform.png" alt="Deep learning speech denoising audio waveform and spectrogram comparison" loading="lazy">
-                        </a>
-                        <div class="card-content">
-                            <div class="card-meta">
-                                <span class="category-tag tag-ai-hpc">AI &amp; HPC</span>
-                                <span class="context-label">EC523 &bull; Deep Learning</span>
-                            </div>
-                            <h2 class="card-title">
-                                <a href="projects/audio-denoising.html">Deep Learning Audio Denoising</a>
-                            </h2>
-                            <p class="card-desc">
-                                Engineered a hybrid deep learning model combining DeltaNet linear attention and full self-attention to separate background environmental noise from human speech in raw audio.
-                            </p>
-                            <ul class="card-bullets">
-                                <li>Formulated a hybrid architecture fusing <strong>DeltaNet linear attention</strong> with self-attention layers to capture multi-scale acoustic features efficiently.</li>
-                                <li>Surpassed traditional DSP noise-cancellation baselines in <strong>perceptual speech quality, SNR, and clarity</strong> metrics.</li>
-                            </ul>
-                            <div class="tech-tags">
-                                <span class="tech-tag">Python/PyTorch</span>
-                                <span class="tech-tag">HPC &amp; AI</span>
-                                <span class="tech-tag">Signal Processing</span>
-                                <span class="tech-tag">Software</span>
-                            </div>
-                            <div class="card-actions">
-                                <a href="projects/audio-denoising.html" class="btn btn-primary">
-                                    <span>Project Details &rarr;</span>
-                                </a>
-                                <a href="https://github.com/tamerlanbaimurat/denoiseaudio-EC523" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
-                                    <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" width="15" height="15" aria-hidden="true">
-                                        <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
-                                    </svg>
-                                    <span>Repo</span>
-                                </a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <!-- 4. Electric Car Safety Latches -->
-                    <article class="project-card" data-category="hardware">
-                        <a href="projects/electric-car-latches.html" class="card-media" title="View Safety Latches Details">
-                            <img src="./Images/latches_preview.png" alt="KiCad PCB layout of electric racecar safety latch boards" loading="lazy">
-                        </a>
-                        <div class="card-content">
-                            <div class="card-meta">
-                                <span class="category-tag tag-hardware">Hardware &amp; Embedded</span>
-                                <span class="context-label">Terrier Motorsport &bull; Formula Hybrid+Electric</span>
-                            </div>
-                            <h2 class="card-title">
-                                <a href="projects/electric-car-latches.html">Electric Racecar Safety Latches</a>
-                            </h2>
-                            <p class="card-desc">
-                                Designed and assembled two custom PCBs serving as electromechanical safety latches for the Ground Low-Voltage (GLV) system of Boston University's electric formula racecar.
-                            </p>
-                            <ul class="card-bullets">
-                                <li>Benchmarked and engineered AMS/IMD latch boards compliant with strict <strong>Formula Hybrid+Electric rules</strong>.</li>
-                                <li>Routed 2-layer schematics in <strong>KiCad</strong>, oversaw manufacturing, and soldered/bench-tested boards under active load with vehicle systems.</li>
-                            </ul>
-                            <div class="tech-tags">
-                                <span class="tech-tag">KiCAD</span>
-                                <span class="tech-tag">Hardware</span>
-                                <span class="tech-tag">Embedded Systems</span>
-                                <span class="tech-tag">Energy &amp; Power Systems</span>
-                            </div>
-                            <div class="card-actions">
-                                <a href="projects/electric-car-latches.html" class="btn btn-primary">
-                                    <span>Project Details &rarr;</span>
-                                </a>
-                                <a href="https://github.com/ItsNotJiaching/ItsNotJiaching/tree/main/AMS-IMD%20Latch%20Redesign%20F24" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
-                                    <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" width="15" height="15" aria-hidden="true">
-                                        <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
-                                    </svg>
-                                    <span>KiCad</span>
-                                </a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <!-- 5. Playable FPGA Pong Game -->
-                    <article class="project-card" data-category="hardware">
-                        <a href="projects/fpga-pong.html" class="card-media" title="View FPGA Pong Details">
-                            <img src="./Images/pong_preview.png" alt="FPGA board connected to monitor running real-time Pong game over VGA" loading="lazy">
-                        </a>
-                        <div class="card-content">
-                            <div class="card-meta">
-                                <span class="category-tag tag-hardware">Hardware &amp; Embedded</span>
-                                <span class="context-label">EC311 &bull; Logic Design</span>
-                            </div>
-                            <h2 class="card-title">
-                                <a href="projects/fpga-pong.html">Playable FPGA Pong Game</a>
-                            </h2>
-                            <p class="card-desc">
-                                Programmed a fully functional replica of Pong from scratch in Verilog HDL, controlling core game state logic, paddle movements, and 60Hz VGA display outputs directly on FPGA hardware.
-                            </p>
-                            <ul class="card-bullets">
-                                <li>Engineered ball trajectory reflection and paddle physics using dedicated <strong>arithmetic logic units (ALUs)</strong> in Verilog.</li>
-                                <li>Synthesized pixel-clock synchronization timing for smooth <strong>VGA 640&times;480 video output</strong> and mapped tactile push-button user controls.</li>
-                            </ul>
-                            <div class="tech-tags">
-                                <span class="tech-tag">Verilog</span>
-                                <span class="tech-tag">Hardware</span>
-                                <span class="tech-tag">Embedded Systems</span>
-                                <span class="tech-tag">Logic Design</span>
-                                <span class="tech-tag">Computer Architecture</span>
-                            </div>
-                            <div class="card-actions">
-                                <a href="projects/fpga-pong.html" class="btn btn-primary">
-                                    <span>Project Details &rarr;</span>
-                                </a>
-                                <a href="https://www.youtube.com/watch?v=2BDRZRhYs44" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
-                                    <svg class="btn-icon text-red" viewBox="0 0 24 24" fill="currentColor" width="15" height="15" aria-hidden="true">
-                                        <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
-                                    </svg>
-                                    <span>Demo</span>
-                                </a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <!-- 6. Pixelshop - Image Filter Web App -->
-                    <article class="project-card" data-category="software">
-                        <a href="projects/pixelshop.html" class="card-media" title="View Pixelshop Details">
-                            <img src="./Images/pixelshop_preview.png" alt="Pixelshop web application interface with image filtering canvas" loading="lazy">
-                        </a>
-                        <div class="card-content">
-                            <div class="card-meta">
-                                <span class="category-tag tag-software">Software &amp; Tools</span>
-                                <span class="context-label">EC327 &bull; Software Engineering (Team Lead)</span>
-                            </div>
-                            <h2 class="card-title">
-                                <a href="projects/pixelshop.html">Pixelshop: Image Filter Web App</a>
-                            </h2>
-                            <p class="card-desc">
-                                An interactive browser-based image editing tool providing real-time pixel-level recoloring, scaling, and custom kernel convolution filtering built using vanilla web technologies.
-                            </p>
-                            <ul class="card-bullets">
-                                <li><strong>Led a team of six software engineers</strong>, driving sprint planning, milestone scheduling, code reviews, and git branching.</li>
-                                <li>Implemented responsive canvas resizing and image convolution filters including <strong>grayscale matrix averaging</strong> and <strong>spatial neighborhood blurring</strong>.</li>
-                            </ul>
-                            <div class="tech-tags">
-                                <span class="tech-tag">JS/HTML/CSS</span>
-                                <span class="tech-tag">Software</span>
-                            </div>
-                            <div class="card-actions">
-                                <a href="projects/pixelshop.html" class="btn btn-primary">
-                                    <span>Project Details &rarr;</span>
-                                </a>
-                                <a href="https://agile.bu.edu/gitlab/ec327-public-projects/2024/group-6" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
-                                    <span>GitLab</span>
-                                </a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <!-- 7. Truss Simulation & Analysis Program -->
-                    <article class="project-card" data-category="software">
-                        <a href="projects/truss-analysis.html" class="card-media" title="View Truss Analysis Details">
-                            <img src="./Images/truss_preview.png" alt="MATLAB plot of truss geometric configurations and member stress simulations" loading="lazy">
-                        </a>
-                        <div class="card-content">
-                            <div class="card-meta">
-                                <span class="category-tag tag-software">Software &amp; Tools</span>
-                                <span class="context-label">EK301 &bull; Engineering Mechanics</span>
-                            </div>
-                            <h2 class="card-title">
-                                <a href="projects/truss-analysis.html">Truss Simulation &amp; Stress Analysis</a>
-                            </h2>
-                            <p class="card-desc">
-                                Developed a custom MATLAB simulation program to model internal member stresses, compute critical buckling thresholds, and optimize the load-to-weight ratio of an acrylic truss.
-                            </p>
-                            <ul class="card-bullets">
-                                <li>Formulated matrix equilibrium equations in <strong>MATLAB</strong> to simulate axial forces and determine the single critical member under point loading.</li>
-                                <li>Iteratively optimized truss geometry and verified strength via physical laser fabrication, achieving a load capacity <strong>100% above requirement</strong>.</li>
-                            </ul>
-                            <div class="tech-tags">
-                                <span class="tech-tag">MATLAB</span>
-                                <span class="tech-tag">Software</span>
-                            </div>
-                            <div class="card-actions">
-                                <a href="projects/truss-analysis.html" class="btn btn-primary">
-                                    <span>Project Details &rarr;</span>
-                                </a>
-                                <a href="https://github.com/ItsNotJiaching/ItsNotJiaching/tree/main/EK301%20Truss%20Analysis%20Program" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
-                                    <span>MATLAB</span>
-                                </a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <!-- 8. Retro Doorbell -->
-                    <article class="project-card" data-category="hardware">
-                        <a href="projects/retro-doorbell.html" class="card-media" title="View Retro Doorbell Details">
-                            <img src="./Images/doorbell_preview.png" alt="Wireless sensor unit and striking chime mechanism for Retro Doorbell" loading="lazy">
-                        </a>
-                        <div class="card-content">
-                            <div class="card-meta">
-                                <span class="category-tag tag-hardware">Hardware &amp; Embedded</span>
-                                <span class="context-label">EK210 &bull; Product Design</span>
-                            </div>
-                            <h2 class="card-title">
-                                <a href="projects/retro-doorbell.html">Retro Mechanical Doorbell</a>
-                            </h2>
-                            <p class="card-desc">
-                                Engineered an electromechanical doorbell uniting contactless wireless sensing with an automated servo striker and acoustic chime, packaged in laser-cut plywood and acrylic enclosures.
-                            </p>
-                            <ul class="card-bullets">
-                                <li>Constructed a battery-powered <strong>wireless sensor unit</strong> equipped with proximity detection to register approaching visitors.</li>
-                                <li>Fabricated custom housing with <strong>laser-cut plywood &amp; acrylic</strong> and programmed Arduino firmware to trigger an electromechanical striking mechanism.</li>
-                            </ul>
-                            <div class="tech-tags">
-                                <span class="tech-tag">Arduino</span>
-                                <span class="tech-tag">C/C++</span>
-                                <span class="tech-tag">Hardware</span>
-                                <span class="tech-tag">Embedded Systems</span>
-                            </div>
-                            <div class="card-actions">
-                                <a href="projects/retro-doorbell.html" class="btn btn-primary">
-                                    <span>Project Details &rarr;</span>
-                                </a>
-                                <a href="https://www.youtube.com/watch?v=-Epjl-1ob7k" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
-                                    <svg class="btn-icon text-red" viewBox="0 0 24 24" fill="currentColor" width="15" height="15" aria-hidden="true">
-                                        <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
-                                    </svg>
-                                    <span>Demo</span>
-                                </a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <!-- 10. AC Power Flow Solver -->
-                    <article class="project-card" data-category="software">
-                        <a href="projects/ac-power-flow.html" class="card-media card-media-illus" title="View AC Power Flow Solver Details">
-                            <div class="illus-badge">Power Grid Simulation &bull; 5-Bus Network</div>
-                            <svg class="illus-art" viewBox="0 0 360 180" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                                <rect width="360" height="180" fill="#f8fafc"/>
-                                <!-- Transmission Grid Lines -->
-                                <line x1="60" y1="50" x2="180" y2="35" stroke="#94a3b8" stroke-width="2"/>
-                                <line x1="180" y1="35" x2="300" y2="60" stroke="#94a3b8" stroke-width="2"/>
-                                <line x1="60" y1="50" x2="100" y2="135" stroke="#94a3b8" stroke-width="2"/>
-                                <line x1="180" y1="35" x2="250" y2="135" stroke="#94a3b8" stroke-width="2"/>
-                                <line x1="100" y1="135" x2="250" y2="135" stroke="#94a3b8" stroke-width="2"/>
-                                <line x1="250" y1="135" x2="300" y2="60" stroke="#94a3b8" stroke-width="2"/>
-
-                                <!-- Bus Nodes -->
-                                <circle cx="60" cy="50" r="16" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
-                                <text x="60" y="54" font-family="JetBrains Mono, monospace" font-size="10" fill="#1d4ed8" text-anchor="middle" font-weight="700">Bus 1</text>
-
-                                <circle cx="180" cy="35" r="16" fill="#f0fdf4" stroke="#16a34a" stroke-width="2"/>
-                                <text x="180" y="39" font-family="JetBrains Mono, monospace" font-size="10" fill="#15803d" text-anchor="middle" font-weight="700">Bus 2</text>
-
-                                <circle cx="300" cy="60" r="16" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
-                                <text x="300" y="64" font-family="JetBrains Mono, monospace" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="700">Bus 3</text>
-
-                                <circle cx="100" cy="135" r="16" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
-                                <text x="100" y="139" font-family="JetBrains Mono, monospace" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="700">Bus 4</text>
-
-                                <circle cx="250" cy="135" r="16" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
-                                <text x="250" y="139" font-family="JetBrains Mono, monospace" font-size="10" fill="#b91c1c" text-anchor="middle" font-weight="700">Bus 5</text>
-                            </svg>
-                        </a>
-                        <div class="card-content">
-                            <div class="card-meta">
-                                <span class="category-tag tag-software">Software &amp; Tools</span>
-                                <span class="context-label">EC417 &bull; Electric Energy Systems</span>
-                            </div>
-                            <h2 class="card-title">
-                                <a href="projects/ac-power-flow.html">AC Power Flow Solver</a>
-                            </h2>
-                            <p class="card-desc">
-                                Implemented fixed-point and Newton-Raphson AC power flow solvers in MATLAB for a 5-bus network, building admittance matrices from &pi;-model line data in polar form.
-                            </p>
-                            <ul class="card-bullets">
-                                <li>Constructed nodal admittance matrices from transmission line parameters in polar form for multi-bus electrical power networks.</li>
-                                <li>Benchmarked solver performance: <strong>Newton-Raphson converged in 4 iterations</strong> versus 12 for fixed-point to a 10<sup>&minus;8</sup> pu mismatch threshold.</li>
-                            </ul>
-                            <div class="tech-tags">
-                                <span class="tech-tag">MATLAB</span>
-                                <span class="tech-tag">Energy &amp; Power Systems</span>
-                                <span class="tech-tag">Software</span>
-                            </div>
-                            <div class="card-actions">
-                                <a href="projects/ac-power-flow.html" class="btn btn-primary">
-                                    <span>Project Details &rarr;</span>
-                                </a>
-                            </div>
-                        </div>
-                    </article>
+                    </section>
 
                 </div>
 
@@ -500,14 +499,17 @@
                 <p class="footer-name"><strong>Jiaxing Wang</strong> &bull; Computer Engineering</p>
                 <p class="footer-meta">Boston University &bull; Class of 2027</p>
             </div>
-            <div class="footer-socials">
-                <a href="./resumes/resume.pdf" target="_blank" rel="noopener noreferrer" class="footer-link">Resume</a>
-                <span class="footer-sep">&bull;</span>
-                <a href="https://github.com/ItsNotJiaching" target="_blank" rel="noopener noreferrer" class="footer-link">GitHub</a>
-                <span class="footer-sep">&bull;</span>
-                <a href="https://www.linkedin.com/in/jiaxingwang1" target="_blank" rel="noopener noreferrer" class="footer-link">LinkedIn</a>
-                <span class="footer-sep">&bull;</span>
-                <a href="mailto:jiaxingw@bu.edu" class="footer-link">jiaxingw@bu.edu</a>
+            <div class="footer-right">
+                <div class="footer-socials">
+                    <a href="./resumes/resume.pdf" target="_blank" rel="noopener noreferrer" class="footer-link">Resume</a>
+                    <span class="footer-sep">&bull;</span>
+                    <a href="https://github.com/ItsNotJiaching" target="_blank" rel="noopener noreferrer" class="footer-link">GitHub</a>
+                    <span class="footer-sep">&bull;</span>
+                    <a href="https://www.linkedin.com/in/jiaxingwang1" target="_blank" rel="noopener noreferrer" class="footer-link">LinkedIn</a>
+                    <span class="footer-sep">&bull;</span>
+                    <a href="mailto:jwang2351@gmail.com" class="footer-link">jwang2351@gmail.com</a>
+                </div>
+                <p class="footer-updated">Last updated: Nov 27, 2026</p>
             </div>
         </div>
     </footer>

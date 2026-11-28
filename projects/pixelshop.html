@@ -12,30 +12,26 @@
     
     <link rel="stylesheet" href="../style.css">
 </head>
-<body class="project-detail-body">
+<body class="project-detail-body" data-project="pixelshop">
     <!-- Top Navigation -->
     <header class="site-header">
         <div class="container header-container">
             <div class="brand-group">
                 <a href="../index.html" class="brand-name">Jiaxing Wang</a>
-                <span class="brand-badge">Boston University &bull; Computer Engineering</span>
+                <span class="brand-badge">ECE &rsquo;27 @ BU</span>
             </div>
-            
-            <nav class="nav-links" aria-label="Project Navigation">
+
+            <nav class="nav-links" aria-label="Main Navigation">
                 <a href="../index.html" class="nav-link">
                     <span>Home</span>
                 </a>
-                <a href="../projects.html" class="nav-link">
-                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18" aria-hidden="true">
-                        <line x1="19" y1="12" x2="5" y2="12"></line>
-                        <polyline points="12 19 5 12 12 5"></polyline>
-                    </svg>
-                    <span>Back to Projects</span>
+                <a href="../projects.html" class="nav-link active-nav">
+                    <span>Projects</span>
                 </a>
                 <a href="../experience.html" class="nav-link">
                     <span>Experience</span>
                 </a>
-                <a href="../resumes/resume.pdf" target="_blank" rel="noopener noreferrer" class="nav-link btn-resume" title="View Resume">
+                <a href="../resumes/resume.pdf" target="_blank" rel="noopener noreferrer" class="nav-link btn-resume" title="View Resume PDF">
                     <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18" aria-hidden="true">
                         <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
                         <polyline points="14 2 14 8 20 8"></polyline>
@@ -44,10 +40,7 @@
                     </svg>
                     <span>Resume</span>
                 </a>
-                <a href="https://github.com/ItsNotJiaching" target="_blank" rel="noopener noreferrer" class="nav-link" title="GitHub">
-                    <span>GitHub</span>
-                </a>
-                <a href="mailto:jiaxingw@bu.edu" class="nav-link btn-contact">
+                <a href="mailto:jwang2351@gmail.com" class="nav-link btn-contact" title="Send Email">
                     <span>Contact</span>
                 </a>
             </nav>
@@ -64,28 +57,20 @@
             </nav>
 
             <div class="project-page-meta">
-                <span class="category-tag tag-software">Software &amp; Tools</span>
-                <span class="context-label">EC327 &bull; Software Engineering (Team Lead)</span>
+                <div class="project-page-meta-left">
+                    <span class="category-tag tag-software">Software</span>
+                    <span class="context-label">EC327 &bull; Software Engineering (Team Lead)</span>
+                </div>
+                <span class="card-date-pill">Nov 2024 &ndash; Dec 2024</span>
             </div>
 
             <h1 class="project-page-title">Pixelshop: Image Filter Web App</h1>
             <p class="project-page-subtitle">
                 An interactive client-side image editing web application offering real-time pixel recoloring, arbitrary scaling, and custom kernel convolution filtering, engineered with an agile team of six developers.
             </p>
-
-            <div class="project-chips-row">
-                <div class="project-chip-item">
-                    <span>Course:</span> <strong>EC327</strong>
-                </div>
-                <div class="project-chip-item">
-                    <span>Role:</span> <strong>Team Lead (6 Engineers)</strong>
-                </div>
-                <div class="project-chip-item">
-                    <span>Tech:</span> <strong>JavaScript &bull; HTML5 Canvas &bull; CSS3</strong>
-                </div>
-                <div class="project-chip-item">
-                    <span>Repository:</span> <strong>BU Agile GitLab</strong>
-                </div>
+            <div class="tech-tags project-header-tools">
+                <span class="tech-tags-label">Tools</span>
+                <span class="tech-tag">JS/HTML/CSS</span>
             </div>
         </div>
     </header>
@@ -214,16 +199,21 @@
                 <p class="footer-name"><strong>Jiaxing Wang</strong> &bull; Computer Engineering</p>
                 <p class="footer-meta">Boston University &bull; Class of 2027</p>
             </div>
-            <div class="footer-socials">
-                <a href="../resumes/resume.pdf" target="_blank" rel="noopener noreferrer" class="footer-link">Resume</a>
-                <span class="footer-sep">&bull;</span>
-                <a href="https://github.com/ItsNotJiaching" target="_blank" rel="noopener noreferrer" class="footer-link">GitHub</a>
-                <span class="footer-sep">&bull;</span>
-                <a href="https://www.linkedin.com/in/jiaxingwang1" target="_blank" rel="noopener noreferrer" class="footer-link">LinkedIn</a>
-                <span class="footer-sep">&bull;</span>
-                <a href="mailto:jiaxingw@bu.edu" class="footer-link">jiaxingw@bu.edu</a>
+            <div class="footer-right">
+                <div class="footer-socials">
+                    <a href="../resumes/resume.pdf" target="_blank" rel="noopener noreferrer" class="footer-link">Resume</a>
+                    <span class="footer-sep">&bull;</span>
+                    <a href="https://github.com/ItsNotJiaching" target="_blank" rel="noopener noreferrer" class="footer-link">GitHub</a>
+                    <span class="footer-sep">&bull;</span>
+                    <a href="https://www.linkedin.com/in/jiaxingwang1" target="_blank" rel="noopener noreferrer" class="footer-link">LinkedIn</a>
+                    <span class="footer-sep">&bull;</span>
+                    <a href="mailto:jwang2351@gmail.com" class="footer-link">jwang2351@gmail.com</a>
+                </div>
+                <p class="footer-updated">Last updated: Nov 27, 2026</p>
             </div>
         </div>
     </footer>
+
+    <script src="../script.js"></script>
 </body>
 </html>
