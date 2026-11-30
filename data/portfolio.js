@@ -14,7 +14,7 @@ window.PORTFOLIO_DATA = {
     "resumePath": "resumes/resume.pdf",
     "siteUrl": "https://itsnotjiaching.github.io",
     "author": "Jiaxing Wang",
-    "assetVersion": "20261128-links2"
+    "assetVersion": "20261129-clean-urls"
   },
   "skills": {
     "groups": [
@@ -129,11 +129,11 @@ window.PORTFOLIO_DATA = {
       "tools": [
         "Cadence Virtuoso"
       ],
-      "detailPage": "projects/cam-sram.html",
+      "detailPage": "projects/cam-sram/",
       "publishDetailLink": true,
       "detailTitleAttr": "View CAM/SRAM Memory Details",
-      "thumbnail": "Images/thumbnails/cam_sram_example.webp",
-      "fullImage": "Images/ec571/cam_sram_example.png",
+      "thumbnail": "images/thumbnails/cam_sram_example.webp",
+      "fullImage": "images/ec571/cam_sram_example.png",
       "thumbnailAlt": "Configurable CAM/SRAM hybrid memory architecture layout",
       "thumbnailWidth": 865,
       "thumbnailHeight": 654,
@@ -145,7 +145,7 @@ window.PORTFOLIO_DATA = {
       "links": [
         {
           "label": "Project Details &rarr;",
-          "url": "projects/cam-sram.html",
+          "url": "projects/cam-sram/",
           "variant": "primary",
           "external": false
         },
@@ -170,11 +170,11 @@ window.PORTFOLIO_DATA = {
         "MATLAB",
         "Python/PyTorch"
       ],
-      "detailPage": "projects/fri-sampling.html",
+      "detailPage": "projects/fri-sampling/",
       "publishDetailLink": true,
       "detailTitleAttr": "View STIR Lab SEM Signal Modeling Details",
-      "thumbnail": "Images/thumbnails/synthetic_fri_recovery.webp",
-      "fullImage": "Images/stir/synthetic_fri_recovery.png",
+      "thumbnail": "images/thumbnails/synthetic_fri_recovery.webp",
+      "fullImage": "images/stir/synthetic_fri_recovery.png",
       "thumbnailAlt": "Synthetic sub-Nyquist FRI sampling and impulse recovery example",
       "thumbnailWidth": 960,
       "thumbnailHeight": 630,
@@ -187,7 +187,7 @@ window.PORTFOLIO_DATA = {
       "links": [
         {
           "label": "Project Details &rarr;",
-          "url": "projects/fri-sampling.html",
+          "url": "projects/fri-sampling/",
           "variant": "primary",
           "external": false
         }
@@ -205,7 +205,7 @@ window.PORTFOLIO_DATA = {
       "tools": [
         "MATLAB"
       ],
-      "detailPage": "projects/ac-power-flow.html",
+      "detailPage": "projects/ac-power-flow/",
       "publishDetailLink": false,
       "thumbnail": null,
       "fullImage": null,
@@ -231,10 +231,10 @@ window.PORTFOLIO_DATA = {
         "C/C++",
         "CUDA"
       ],
-      "detailPage": "projects/dense-solver.html",
+      "detailPage": "projects/dense-solver/",
       "publishDetailLink": false,
-      "thumbnail": "Images/thumbnails/dense_sole_speedup.webp",
-      "fullImage": "Images/dense_sole_speedup.png",
+      "thumbnail": "images/thumbnails/dense_sole_speedup.webp",
+      "fullImage": "images/dense_sole_speedup.png",
       "thumbnailAlt": "Dense LU solver GPU benchmark and speedup comparison",
       "thumbnailWidth": 960,
       "thumbnailHeight": 593,
@@ -266,10 +266,10 @@ window.PORTFOLIO_DATA = {
       "tools": [
         "Python/PyTorch"
       ],
-      "detailPage": "projects/audio-denoising.html",
+      "detailPage": "projects/audio-denoising/",
       "publishDetailLink": false,
-      "thumbnail": "Images/thumbnails/audio_denoising_waveform.webp",
-      "fullImage": "Images/audio_denoising_waveform.png",
+      "thumbnail": "images/thumbnails/audio_denoising_waveform.webp",
+      "fullImage": "images/audio_denoising_waveform.png",
       "thumbnailAlt": "Deep learning speech denoising audio waveform and spectrogram comparison",
       "thumbnailWidth": 960,
       "thumbnailHeight": 590,
@@ -299,10 +299,10 @@ window.PORTFOLIO_DATA = {
       "tools": [
         "Verilog"
       ],
-      "detailPage": "projects/fpga-pong.html",
+      "detailPage": "projects/fpga-pong/",
       "publishDetailLink": false,
-      "thumbnail": "Images/thumbnails/pong_preview.webp",
-      "fullImage": "Images/pong_preview.png",
+      "thumbnail": "images/thumbnails/pong_preview.webp",
+      "fullImage": "images/pong_preview.png",
       "thumbnailAlt": "FPGA board connected to monitor running real-time Pong game over VGA",
       "thumbnailWidth": 960,
       "thumbnailHeight": 573,
@@ -332,10 +332,10 @@ window.PORTFOLIO_DATA = {
       "tools": [
         "JS/HTML/CSS"
       ],
-      "detailPage": "projects/pixelshop.html",
+      "detailPage": "projects/pixelshop/",
       "publishDetailLink": false,
-      "thumbnail": "Images/thumbnails/pixelshop_preview.webp",
-      "fullImage": "Images/pixelshop_preview.png",
+      "thumbnail": "images/thumbnails/pixelshop_preview.webp",
+      "fullImage": "images/pixelshop_preview.png",
       "thumbnailAlt": "Pixelshop web application interface with image filtering canvas",
       "thumbnailWidth": 960,
       "thumbnailHeight": 448,
@@ -366,10 +366,10 @@ window.PORTFOLIO_DATA = {
         "Arduino",
         "C/C++"
       ],
-      "detailPage": "projects/retro-doorbell.html",
+      "detailPage": "projects/retro-doorbell/",
       "publishDetailLink": false,
-      "thumbnail": "Images/thumbnails/doorbell_preview.webp",
-      "fullImage": "Images/doorbell_preview.png",
+      "thumbnail": "images/thumbnails/doorbell_preview.webp",
+      "fullImage": "images/doorbell_preview.png",
       "thumbnailAlt": "Wireless sensor unit and striking chime mechanism for Retro Doorbell",
       "thumbnailWidth": 960,
       "thumbnailHeight": 868,
@@ -400,10 +400,10 @@ window.PORTFOLIO_DATA = {
       "tools": [
         "KiCAD"
       ],
-      "detailPage": "projects/electric-car-latches.html",
+      "detailPage": "projects/electric-car-latches/",
       "publishDetailLink": false,
-      "thumbnail": "Images/thumbnails/latches_preview.webp",
-      "fullImage": "Images/latches_preview.png",
+      "thumbnail": "images/thumbnails/latches_preview.webp",
+      "fullImage": "images/latches_preview.png",
       "thumbnailAlt": "KiCad PCB layout of electric racecar safety latch boards",
       "thumbnailWidth": 960,
       "thumbnailHeight": 376,
@@ -433,10 +433,10 @@ window.PORTFOLIO_DATA = {
       "tools": [
         "MATLAB"
       ],
-      "detailPage": "projects/truss-analysis.html",
+      "detailPage": "projects/truss-analysis/",
       "publishDetailLink": false,
-      "thumbnail": "Images/thumbnails/truss_preview.webp",
-      "fullImage": "Images/truss_preview.png",
+      "thumbnail": "images/thumbnails/truss_preview.webp",
+      "fullImage": "images/truss_preview.png",
       "thumbnailAlt": "MATLAB plot of truss geometric configurations and member stress simulations",
       "thumbnailWidth": 960,
       "thumbnailHeight": 573,
@@ -488,7 +488,7 @@ window.PORTFOLIO_DATA = {
       "links": [
         {
           "label": "SEM Signal Modeling Project &rarr;",
-          "url": "projects/fri-sampling.html",
+          "url": "projects/fri-sampling/",
           "variant": "primary",
           "external": false
         }
@@ -569,7 +569,7 @@ window.PORTFOLIO_DATA = {
       "links": [
         {
           "label": "Electric Racecar Safety Latches Project &rarr;",
-          "url": "projects.html#electric-car-latches",
+          "url": "projects/#electric-car-latches",
           "variant": "primary",
           "external": false
         }

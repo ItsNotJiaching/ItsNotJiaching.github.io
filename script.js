@@ -99,7 +99,8 @@ function escapeHtml(value) {
 function getRootPrefix() {
     const styleLink = document.querySelector('link[href*="style.css"]');
     const href = styleLink ? styleLink.getAttribute('href') : '';
-    return href.startsWith('../') ? '../' : '';
+    const match = href.match(/^((?:\.\.\/)+)/);
+    return match ? match[1] : '';
 }
 
 function resolveSiteUrl(rawUrl, root) {
@@ -137,17 +138,17 @@ function renderSiteChrome() {
         headerEl.innerHTML = `
             <div class="container header-container">
                 <div class="brand-group">
-                    <a href="${root}index.html" class="brand-name">${escapeHtml(SITE_CONFIG.brandName)}</a>
+                    <a href="${root || './'}" class="brand-name">${escapeHtml(SITE_CONFIG.brandName)}</a>
                     <span class="brand-badge">${escapeHtml(SITE_CONFIG.brandBadge)}</span>
                 </div>
                 <nav class="nav-links" aria-label="Main Navigation">
-                    <a href="${root}index.html" class="nav-link${activeNav === 'home' ? ' active-nav' : ''}">
+                    <a href="${root || './'}" class="nav-link${activeNav === 'home' ? ' active-nav' : ''}">
                         <span>Home</span>
                     </a>
-                    <a href="${root}projects.html" class="nav-link${activeNav === 'projects' ? ' active-nav' : ''}">
+                    <a href="${root}projects/" class="nav-link${activeNav === 'projects' ? ' active-nav' : ''}">
                         <span>Projects</span>
                     </a>
-                    <a href="${root}experience.html" class="nav-link${activeNav === 'experience' ? ' active-nav' : ''}">
+                    <a href="${root}experience/" class="nav-link${activeNav === 'experience' ? ' active-nav' : ''}">
                         <span>Experience</span>
                     </a>
                     <a href="${escapeHtml(resumeHref)}" target="_blank" rel="noopener noreferrer" class="nav-link btn-resume" title="View Resume PDF">
@@ -403,14 +404,22 @@ function syncMissingRegistryProjectCards() {
 
 function getProjectSlugFromCard(card) {
     if (card.dataset.project) return card.dataset.project;
-    const link = card.querySelector('a[href*="projects/"]');
-    const match = link ? link.getAttribute('href').match(/projects\/([^/.?#]+)\.html/) : null;
-    return match ? match[1] : null;
+    const link = card.querySelector('.card-media[href], .card-title a[href], .card-actions a[href]');
+    const rawHref = link ? (link.getAttribute('href') || '') : '';
+    if (rawHref && !/^[a-z]+:/i.test(rawHref)) {
+        const cleanHref = rawHref.split('#')[0].split('?')[0];
+        const match = cleanHref.match(/(?:^|\/)(?:projects\/)?([^/.]+)(?:\/(?:index\.html)?|\.html)?$/);
+        if (match && match[1] !== 'projects' && match[1] !== 'index') {
+            return match[1];
+        }
+    }
+    return card.id || null;
 }
 
 function getCurrentProjectSlug() {
     if (document.body.dataset.project) return document.body.dataset.project;
-    const match = window.location.pathname.match(/\/([^/]+)\.html$/);
+    const cleanPath = window.location.pathname.replace(/\/index\.html$/i, '/');
+    const match = cleanPath.match(/\/projects\/([^/]+?)(?:\.html)?\/?$/);
     return match ? match[1] : null;
 }
 
@@ -587,11 +596,11 @@ function initProjectDetailReaderUx() {
 
             const leftHtml = prevProj
                 ? `<a href="${escapeHtml(resolveSiteUrl(prevProj.detailPage, root))}" class="detail-page-link detail-page-prev"><span class="detail-page-kicker">&larr; Previous Project</span><span class="detail-page-name">${escapeHtml(prevProj.title)}</span></a>`
-                : `<a href="${root}projects.html" class="detail-page-link detail-page-prev"><span class="detail-page-kicker">&larr; Portfolio Grid</span><span class="detail-page-name">Browse All ${PROJECT_LIST.length} Projects</span></a>`;
+                : `<a href="${root}projects/" class="detail-page-link detail-page-prev"><span class="detail-page-kicker">&larr; Portfolio Grid</span><span class="detail-page-name">Browse All ${PROJECT_LIST.length} Projects</span></a>`;
 
             const rightHtml = nextProj
                 ? `<a href="${escapeHtml(resolveSiteUrl(nextProj.detailPage, root))}" class="detail-page-link detail-page-next"><span class="detail-page-kicker">Next Project &rarr;</span><span class="detail-page-name">${escapeHtml(nextProj.title)}</span></a>`
-                : `<a href="${root}projects.html" class="detail-page-link detail-page-next"><span class="detail-page-kicker">Explore More &rarr;</span><span class="detail-page-name">View All ${PROJECT_LIST.length} Projects</span></a>`;
+                : `<a href="${root}projects/" class="detail-page-link detail-page-next"><span class="detail-page-kicker">Explore More &rarr;</span><span class="detail-page-name">View All ${PROJECT_LIST.length} Projects</span></a>`;
 
             nav.innerHTML = `${leftHtml}${rightHtml}`;
             detailContainer.appendChild(nav);
@@ -1022,6 +1031,8 @@ function initImageLightbox() {
 }
 
 document.addEventListener('DOMContentLoaded', () => {
+    const rootPrefix = getRootPrefix();
+
     renderSiteChrome();
     renderHomeFeaturedProjects();
     syncProjectDetailHeader();
@@ -1036,7 +1047,7 @@ document.addEventListener('DOMContentLoaded', () => {
         noResultsId: 'noResults',
         resetBtnId: 'resetFilters',
         crossLinkId: 'projectsCrossLink',
-        crossPageHref: 'experience.html',
+        crossPageHref: `${rootPrefix}experience/`,
         crossPageLabel: 'Experience',
         itemNoun: 'projects'
     });
@@ -1048,7 +1059,7 @@ document.addEventListener('DOMContentLoaded', () => {
         noResultsId: 'expNoResults',
         resetBtnId: 'expResetFilters',
         crossLinkId: 'expCrossLink',
-        crossPageHref: 'projects.html',
+        crossPageHref: `${rootPrefix}projects/`,
         crossPageLabel: 'Projects',
         itemNoun: 'roles & clubs'
     });

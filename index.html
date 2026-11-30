@@ -23,25 +23,25 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 
-    <link rel="stylesheet" href="style.css?v=20261128-links2">
+    <link rel="stylesheet" href="style.css?v=20261129-clean-urls">
 </head>
 <body class="home-page">
     <!-- Top Navigation -->
     <header class="site-header">
         <div class="container header-container">
             <div class="brand-group">
-                <a href="index.html" class="brand-name">Jiaxing Wang</a>
+                <a href="./" class="brand-name">Jiaxing Wang</a>
                 <span class="brand-badge">ECE &rsquo;27 @ BU</span>
             </div>
 
             <nav class="nav-links" aria-label="Main Navigation">
-                <a href="index.html" class="nav-link active-nav">
+                <a href="./" class="nav-link active-nav">
                     <span>Home</span>
                 </a>
-                <a href="projects.html" class="nav-link">
+                <a href="projects/" class="nav-link">
                     <span>Projects</span>
                 </a>
-                <a href="experience.html" class="nav-link">
+                <a href="experience/" class="nav-link">
                     <span>Experience</span>
                 </a>
                 <a href="./resumes/resume.pdf" target="_blank" rel="noopener noreferrer" class="nav-link btn-resume" title="View Resume PDF">
@@ -73,10 +73,10 @@
                         </p>
                         <div class="home-bio">
                             <p>
-                                In class, I'm building systems close to the underlying physics and hardware architecture, such as <a href="projects/cam-sram.html">laying out memory cells</a> at the transistor level, analyzing <a href="projects.html#ac-power-flow">transmission systems</a>, and <a href="projects.html#dense-solver">optimizing scientific calculations on GPUs</a>.
+                                In class, I'm building systems close to the underlying physics and hardware architecture, such as <a href="projects/cam-sram/">laying out memory cells</a> at the transistor level, analyzing <a href="projects/#ac-power-flow">transmission systems</a>, and <a href="projects/#dense-solver">optimizing scientific calculations on GPUs</a>.
                             </p>
                             <p>
-                                Outside of the lecture hall, I'm an <a href="experience.html#con-edison">Engineering Assistant at <strong>Con Edison</strong></a>, a researcher of <a href="projects/fri-sampling.html">SEM signal reconstruction</a> in Prof. Vivek Goyal's <a href="experience.html#stir-lab"><strong>STIR Lab</strong></a>, a <a href="experience.html#teaching-assistant">teaching assistant</a>, and a tournament organizer at <a href="experience.html#mit-science-bowl">MIT Science Bowl</a>.
+                                Outside of the lecture hall, I'm an <a href="experience/#con-edison">Engineering Assistant at <strong>Con Edison</strong></a>, a researcher of <a href="projects/fri-sampling/">SEM signal reconstruction</a> in Prof. Vivek Goyal's <a href="experience/#stir-lab"><strong>STIR Lab</strong></a>, a <a href="experience/#teaching-assistant">teaching assistant</a>, and a tournament organizer at <a href="experience/#mit-science-bowl">MIT Science Bowl</a>.
                             </p>
                         </div>
                         <div class="home-cta-row">
@@ -94,34 +94,9 @@
                         </div>
                     </div>
 
-                    <aside class="home-snapshot-card" aria-label="Quick Overview">
-                        <div class="snapshot-header">
-                            <span class="snapshot-kicker">At a Glance</span>
-                            <span class="snapshot-location">Boston &bull; NYC</span>
-                        </div>
-                        <dl class="snapshot-list">
-                            <div class="snapshot-row">
-                                <dt>Education</dt>
-                                <dd>Boston University (expected May 2027)</dd>
-                            </div>
-                            <div class="snapshot-row">
-                                <dt>Degree</dt>
-                                <dd>B.S. Computer Engineering, Minor in Electrical Engineering</dd>
-                            </div>
-                            <div class="snapshot-row">
-                                <dt>GPA</dt>
-                                <dd>3.91 / 4.0</dd>
-                            </div>
-                            <div class="snapshot-row">
-                                <dt>Current Roles</dt>
-                                <dd>Con Edison &bull; BU STIR Lab &bull; BU Teaching Assistant</dd>
-                            </div>
-                            <div class="snapshot-row">
-                                <dt>Core Areas</dt>
-                                <dd>VLSI &amp; Digital Design, Signal Processing, Energy & Power Systems, HPC &amp; AI</dd>
-                            </div>
-                        </dl>
-                    </aside>
+                    <div class="home-portrait-wrap">
+                        <img src="./images/portrait.webp" alt="Portrait of Jiaxing Wang" class="home-portrait-img" width="900" height="599" decoding="async" fetchpriority="high">
+                    </div>
                 </div>
             </div>
         </section>
@@ -261,16 +236,16 @@
                             Some detailed documentation of my projects in digital VLSI design and signal processing.
                         </p>
                     </div>
-                    <a href="projects.html" class="btn btn-outline home-section-more">
+                    <a href="projects/" class="btn btn-outline home-section-more">
                         <span>View All 10 Projects &rarr;</span>
                     </a>
                 </div>
 
                 <div class="projects-grid home-featured-grid" id="homeFeaturedGrid">
                     <article class="project-card project-card-featured" data-project="cam-sram">
-                        <a href="projects/cam-sram.html" class="card-media" title="View CAM/SRAM Memory Details">
+                        <a href="projects/cam-sram/" class="card-media" title="View CAM/SRAM Memory Details">
                             <span class="featured-badge">&#9733; Featured</span>
-                            <img src="./Images/thumbnails/cam_sram_example.webp" alt="Configurable CAM/SRAM hybrid memory architecture layout" width="865" height="654" loading="lazy" decoding="async">
+                            <img src="./images/thumbnails/cam_sram_example.webp" alt="Configurable CAM/SRAM hybrid memory architecture layout" width="865" height="654" loading="lazy" decoding="async">
                         </a>
                         <div class="card-content">
                             <div class="card-meta">
@@ -280,7 +255,7 @@
                                 <span class="card-date-pill">Mar 2026 &ndash; Apr 2026</span>
                             </div>
                             <h3 class="card-title">
-                                <a href="projects/cam-sram.html">Configurable CAM/SRAM Memory Design</a>
+                                <a href="projects/cam-sram/">Configurable CAM/SRAM Memory Design</a>
                             </h3>
                             <p class="card-desc">
                                 Implemented configurable memory in <strong>Cadence Virtuoso</strong> enabling content-addressable memory search and in-place logic operations using standard 6T SRAM memory cells.
@@ -290,7 +265,7 @@
                                 <span class="tech-tag">Cadence Virtuoso</span>
                             </div>
                             <div class="card-actions">
-                                <a href="projects/cam-sram.html" class="btn btn-primary">
+                                <a href="projects/cam-sram/" class="btn btn-primary">
                                     <span>Project Details &rarr;</span>
                                 </a>
                             </div>
@@ -298,9 +273,9 @@
                     </article>
 
                     <article class="project-card project-card-featured" data-project="fri-sampling">
-                        <a href="projects/fri-sampling.html" class="card-media" title="View STIR Lab SEM Signal Modeling Details">
+                        <a href="projects/fri-sampling/" class="card-media" title="View STIR Lab SEM Signal Modeling Details">
                             <span class="featured-badge">&#9733; Featured</span>
-                            <img src="./Images/thumbnails/synthetic_fri_recovery.webp" alt="Synthetic sub-Nyquist FRI sampling and impulse recovery example" width="960" height="630" loading="lazy" decoding="async">
+                            <img src="./images/thumbnails/synthetic_fri_recovery.webp" alt="Synthetic sub-Nyquist FRI sampling and impulse recovery example" width="960" height="630" loading="lazy" decoding="async">
                         </a>
                         <div class="card-content">
                             <div class="card-meta">
@@ -310,7 +285,7 @@
                                 <span class="card-date-pill">Feb 2026 &ndash; Present</span>
                             </div>
                             <h3 class="card-title">
-                                <a href="projects/fri-sampling.html">SEM Signal Modeling</a>
+                                <a href="projects/fri-sampling/">SEM Signal Modeling</a>
                             </h3>
                             <p class="card-desc">
                                 Built MATLAB signal processing pipelines to analyze scanning electron microscopy (SEM) waveforms using finite rate of innovation (FRI) sampling and peak detection modeling.
@@ -321,7 +296,7 @@
                                 <span class="tech-tag">Python/PyTorch</span>
                             </div>
                             <div class="card-actions">
-                                <a href="projects/fri-sampling.html" class="btn btn-primary">
+                                <a href="projects/fri-sampling/" class="btn btn-primary">
                                     <span>Project Details &rarr;</span>
                                 </a>
                             </div>
@@ -350,13 +325,13 @@
                             <span class="context-label">Filterable by Tool &amp; Subject</span>
                         </div>
                         <h3 class="home-dest-title">
-                            <a href="projects.html">Projects</a>
+                            <a href="projects/">Projects</a>
                         </h3>
                         <p class="home-dest-desc">
                             Read about the projects I've worked on, covering objectives, design methods, quantitative results, schematics, and code across VLSI, signal processing, high performance computing, and more.
                         </p>
                         <div class="card-actions">
-                            <a href="projects.html" class="btn btn-primary">
+                            <a href="projects/" class="btn btn-primary">
                                 <span>Explore Projects &rarr;</span>
                             </a>
                         </div>
@@ -369,13 +344,13 @@
                             <span class="context-label">Filterable by Tool &amp; Subject</span>
                         </div>
                         <h3 class="home-dest-title">
-                            <a href="experience.html">Experience &amp; Leadership</a>
+                            <a href="experience/">Experience &amp; Leadership</a>
                         </h3>
                         <p class="home-dest-desc">
                             Check out what I've been up to at Con Edison, the Signal Transformation and Image Representation (STIR) Lab, MIT Science Bowl, and more!
                         </p>
                         <div class="card-actions">
-                            <a href="experience.html" class="btn btn-primary">
+                            <a href="experience/" class="btn btn-primary">
                                 <span>View Experience &rarr;</span>
                             </a>
                         </div>
@@ -407,7 +382,7 @@
         </div>
     </footer>
 
-    <script src="data/portfolio.js?v=20261128-links2"></script>
-    <script src="script.js?v=20261128-links2"></script>
+    <script src="data/portfolio.js?v=20261129-clean-urls"></script>
+    <script src="script.js?v=20261129-clean-urls"></script>
 </body>
 </html>

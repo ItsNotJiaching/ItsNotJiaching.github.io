@@ -17,6 +17,16 @@ const __dirname = path.dirname(__filename);
 const ROOT = path.resolve(__dirname, '..');
 const CHECK_ONLY = process.argv.includes('--check');
 
+function resolveTargetFile(absPath) {
+    if (!fs.existsSync(absPath)) return null;
+    const stat = fs.statSync(absPath);
+    if (stat.isDirectory()) {
+        const indexPath = path.join(absPath, 'index.html');
+        return fs.existsSync(indexPath) ? indexPath : null;
+    }
+    return absPath;
+}
+
 function readJson(relPath) {
     return JSON.parse(fs.readFileSync(path.join(ROOT, relPath), 'utf8'));
 }
@@ -90,7 +100,7 @@ function validateRegistry(data, schema) {
         }
 
         for (const fileField of ['thumbnail', 'fullImage', 'detailPage']) {
-            if (proj[fileField] && !fs.existsSync(path.join(ROOT, proj[fileField]))) {
+            if (proj[fileField] && !resolveTargetFile(path.join(ROOT, proj[fileField]))) {
                 errors.push(`Project ${proj.slug} missing referenced file ${fileField}: ${proj[fileField]}`);
             }
         }
@@ -131,7 +141,7 @@ function validateRegistry(data, schema) {
         for (const link of exp.links || []) {
             if (!link.external && link.url && !link.url.startsWith('#')) {
                 const targetFile = link.url.split('#')[0].split('?')[0];
-                if (!fs.existsSync(path.join(ROOT, targetFile))) {
+                if (!resolveTargetFile(path.join(ROOT, targetFile))) {
                     errors.push(`Experience ${exp.id} broken internal link: ${link.url}`);
                 }
             }
@@ -150,14 +160,22 @@ function validateRegistry(data, schema) {
 }
 
 function collectHtmlFiles() {
-    const rootHtml = fs.readdirSync(ROOT)
-        .filter(name => name.endsWith('.html'))
-        .map(name => path.join(ROOT, name));
-    const projectsDir = path.join(ROOT, 'projects');
-    const detailHtml = fs.existsSync(projectsDir)
-        ? fs.readdirSync(projectsDir).filter(n => n.endsWith('.html')).map(n => path.join(projectsDir, n))
-        : [];
-    return [...rootHtml, ...detailHtml];
+    const ignoredDirs = new Set(['.git', '.github', 'data', 'images', 'resumes', 'schema', 'scripts', 'node_modules']);
+    const results = [];
+    function walk(dir) {
+        for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+            const fullPath = path.join(dir, entry.name);
+            if (entry.isDirectory()) {
+                if (!ignoredDirs.has(entry.name) && !entry.name.startsWith('.')) {
+                    walk(fullPath);
+                }
+            } else if (entry.isFile() && entry.name.endsWith('.html')) {
+                results.push(fullPath);
+            }
+        }
+    }
+    walk(ROOT);
+    return results.sort();
 }
 
 function validateHtmlFiles(data) {
@@ -219,12 +237,13 @@ function validateHtmlFiles(data) {
             const cleanRel = pathPart.split('?')[0];
             if (!cleanRel) continue;
             const resolved = path.resolve(dir, cleanRel);
-            if (!resolved.startsWith(ROOT) || !fs.existsSync(resolved)) {
+            const targetFile = resolved.startsWith(ROOT) ? resolveTargetFile(resolved) : null;
+            if (!targetFile) {
                 errors.push(`${relFile} has broken local reference: ${rawTarget}`);
                 continue;
             }
-            if (hashPart && resolved.endsWith('.html')) {
-                if (!getIdsForFile(resolved).has(hashPart)) {
+            if (hashPart && targetFile.endsWith('.html')) {
+                if (!getIdsForFile(targetFile).has(hashPart)) {
                     errors.push(`${relFile} has broken target anchor #${hashPart} in ${cleanRel}`);
                 }
             }
