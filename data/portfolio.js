@@ -135,8 +135,8 @@ window.PORTFOLIO_DATA = {
       "thumbnail": "images/thumbnails/cam_sram_example.webp",
       "fullImage": "images/ec571/cam_sram_example.png",
       "thumbnailAlt": "Configurable CAM/SRAM hybrid memory architecture layout",
-      "thumbnailWidth": 865,
-      "thumbnailHeight": 654,
+      "thumbnailWidth": 1280,
+      "thumbnailHeight": 720,
       "summary": "Implemented configurable memory in <strong>Cadence Virtuoso</strong> enabling content-addressable memory search and in-place logic operations using standard 6T SRAM memory cells.",
       "bullets": [
         "Built a 4-bit <strong>configurable CAM/SRAM memory</strong> layout consisting of a 4&times;4 6T SRAM array, sense amplifiers, and buffers.",
@@ -167,17 +167,16 @@ window.PORTFOLIO_DATA = {
         "Signal Processing"
       ],
       "tools": [
-        "MATLAB",
-        "Python/PyTorch"
+        "MATLAB"
       ],
       "detailPage": "projects/fri-sampling/",
       "publishDetailLink": true,
       "detailTitleAttr": "View STIR Lab SEM Signal Modeling Details",
-      "thumbnail": "images/thumbnails/synthetic_fri_recovery.webp",
-      "fullImage": "images/stir/synthetic_fri_recovery.png",
-      "thumbnailAlt": "Synthetic sub-Nyquist FRI sampling and impulse recovery example",
-      "thumbnailWidth": 960,
-      "thumbnailHeight": 630,
+      "thumbnail": "images/thumbnails/kernel_modeling.webp",
+      "fullImage": "images/stir/kernel_modeling.png",
+      "thumbnailAlt": "Zoomed comparison of original SEM signal against Gaussian kernel and Gamma pulse-shape models",
+      "thumbnailWidth": 1280,
+      "thumbnailHeight": 720,
       "summary": "Built MATLAB signal processing pipelines to analyze scanning electron microscopy (SEM) waveforms using finite rate of innovation (FRI) sampling and peak detection modeling.",
       "bullets": [
         "Implemented sub-Nyquist <strong>finite rate of innovation (FRI) reconstruction</strong> to model and recover Dirac-like signals.",
