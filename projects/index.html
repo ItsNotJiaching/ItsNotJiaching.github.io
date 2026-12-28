@@ -111,7 +111,7 @@
                                         Implemented configurable memory in <strong>Cadence Virtuoso</strong> enabling content-addressable memory search and in-place logic operations using standard 6T SRAM memory cells.
                                     </p>
                                     <ul class="card-bullets">
-                                        <li>Built a 4-bit <strong>configurable CAM/SRAM memory</strong> layout consisting of a 4&times;4 6T SRAM array, sense amplifiers, and buffers.</li>
+                                        <li>Built a <strong>schematic-level 4&times;4 configurable CAM/SRAM memory design</strong> consisting of a 4&times;4 6T SRAM array, sense amplifiers, and buffers.</li>
                                         <li>Simulated <strong>transistor-level memory</strong> circuits, debugging testbenches and analyzing how <strong>PMOS/NMOS strength ratios</strong> affect performance.</li>
                                     </ul>
                                     <div class="tech-tags">
@@ -327,11 +327,11 @@
                                     </div>
                                     <h2 class="card-title">Playable FPGA Pong Game</h2>
                                     <p class="card-desc">
-                                        Programmed a fully functional version of Pong from scratch in Verilog HDL, controlling core game state logic, paddle movements, and 60Hz VGA display outputs directly on FPGA hardware.
+                                        Built a two-player Pong game on an Artix-7 FPGA in Verilog HDL in a team of 4. My contributions:
                                     </p>
                                     <ul class="card-bullets">
-                                        <li>Engineered <strong>ball trajectory reflection and paddle physics</strong> in Verilog.</li>
-                                        <li>Synthesized pixel-clock synchronization timing for smooth VGA 640&times;480 video output and mapped tactile push-button user controls.</li>
+                                        <li>Wrote Verilog <strong>ball-motion and collision modules</strong>, updating position at <strong>25 Hz</strong> on a 640&times;480 playfield and handling bounces off 4 surfaces (2 paddles, 2 walls).</li>
+                                        <li>Devised bounding-box collision and scoring logic using <strong>6-bit signed velocities</strong>, increasing ball speed on paddle hits and re-centering the ball after each point.</li>
                                     </ul>
                                     <div class="tech-tags">
                                         <span class="tech-tags-label">Tools</span>
@@ -470,7 +470,7 @@
                                         Developed a custom MATLAB simulation program to model internal member stresses, compute critical buckling thresholds, and optimize the load-to-weight ratio of an acrylic truss.
                                     </p>
                                     <ul class="card-bullets">
-                                        <li>Formulated matrix equilibrium equations in <strong>MATLAB</strong> to simulate tensional forces and determine the critical buckling member.</li>
+                                        <li>Formulated matrix equilibrium equations in <strong>MATLAB</strong> to simulate compressional forces and determine the critical buckling member.</li>
                                         <li>Optimized truss geometry and verified strength via physical fabrication, achieving a load capacity <strong>50% above requirement</strong>.</li>
                                     </ul>
                                     <div class="tech-tags">
@@ -520,7 +520,7 @@
                     <span class="footer-sep">&bull;</span>
                     <a href="mailto:jwang2351@gmail.com" class="footer-link">jwang2351@gmail.com</a>
                 </div>
-                <p class="footer-updated">Last updated Nov 28, 2026</p>
+                <p class="footer-updated">Last updated Dec 28, 2026</p>
             </div>
         </div>
     </footer>

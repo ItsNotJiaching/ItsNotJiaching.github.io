@@ -7,7 +7,7 @@ window.PORTFOLIO_DATA = {
     "footerTitle": "Jiaxing Wang",
     "footerSubtitle": "Computer Engineering",
     "footerMeta": "Boston University • Class of 2027",
-    "lastUpdated": "Nov 28, 2026",
+    "lastUpdated": "Dec 28, 2026",
     "email": "jwang2351@gmail.com",
     "githubUrl": "https://github.com/ItsNotJiaching",
     "linkedinUrl": "https://www.linkedin.com/in/jiaxingwang1",
@@ -139,7 +139,7 @@ window.PORTFOLIO_DATA = {
       "thumbnailHeight": 720,
       "summary": "Implemented configurable memory in <strong>Cadence Virtuoso</strong> enabling content-addressable memory search and in-place logic operations using standard 6T SRAM memory cells.",
       "bullets": [
-        "Built a 4-bit <strong>configurable CAM/SRAM memory</strong> layout consisting of a 4&times;4 6T SRAM array, sense amplifiers, and buffers.",
+        "Built a <strong>schematic-level 4&times;4 configurable CAM/SRAM memory design</strong> consisting of a 4&times;4 6T SRAM array, sense amplifiers, and buffers.",
         "Simulated <strong>transistor-level memory</strong> circuits, debugging testbenches and analyzing how <strong>PMOS/NMOS strength ratios</strong> affect performance."
       ],
       "links": [
@@ -305,10 +305,10 @@ window.PORTFOLIO_DATA = {
       "thumbnailAlt": "FPGA board connected to monitor running real-time Pong game over VGA",
       "thumbnailWidth": 960,
       "thumbnailHeight": 573,
-      "summary": "Programmed a fully functional version of Pong from scratch in Verilog HDL, controlling core game state logic, paddle movements, and 60Hz VGA display outputs directly on FPGA hardware.",
+      "summary": "Built a two-player Pong game on an Artix-7 FPGA in Verilog HDL in a team of 4. My contributions:",
       "bullets": [
-        "Engineered <strong>ball trajectory reflection and paddle physics</strong> in Verilog.",
-        "Synthesized pixel-clock synchronization timing for smooth VGA 640&times;480 video output and mapped tactile push-button user controls."
+        "Wrote Verilog <strong>ball-motion and collision modules</strong>, updating position at <strong>25 Hz</strong> on a 640&times;480 playfield and handling bounces off 4 surfaces (2 paddles, 2 walls).",
+        "Devised bounding-box collision and scoring logic using <strong>6-bit signed velocities</strong>, increasing ball speed on paddle hits and re-centering the ball after each point."
       ],
       "links": [
         {
@@ -441,7 +441,7 @@ window.PORTFOLIO_DATA = {
       "thumbnailHeight": 573,
       "summary": "Developed a custom MATLAB simulation program to model internal member stresses, compute critical buckling thresholds, and optimize the load-to-weight ratio of an acrylic truss.",
       "bullets": [
-        "Formulated matrix equilibrium equations in <strong>MATLAB</strong> to simulate tensional forces and determine the critical buckling member.",
+        "Formulated matrix equilibrium equations in <strong>MATLAB</strong> to simulate compressional forces and determine the critical buckling member.",
         "Optimized truss geometry and verified strength via physical fabrication, achieving a load capacity <strong>50% above requirement</strong>."
       ],
       "links": [
@@ -462,9 +462,8 @@ window.PORTFOLIO_DATA = {
       "company": "Con Edison &bull; B/Q Regional Engineering &bull; Brooklyn, NY",
       "date": "Jan 2023 – Present",
       "bullets": [
-        "Designed a <strong>140MW electrical distribution grid load transfer strategy</strong> across 4kV and 27kV feeders by optimizing network boundary configurations, <strong>reducing projected capital costs by 60%</strong> through targeted feeder consolidation and routing analysis.",
-        "Developed a cash-flow-driven <strong>material demand forecasting model</strong> in Excel with dynamic budget allocation, enabling Supply Chain and Construction Management to accurately allocate resources across multi-year capital procurement cycles.",
-        "Maintained and cross-referenced distribution network documentation against live project schedules, identifying load transfer feasibility constraints and supporting engineering decision-making for capacity planning across the Brooklyn/Queens regional grid."
+        "Developed a <strong>140 MW load transfer strategy</strong> across 4 kV and 27 kV feeders, <strong>cutting projected capital costs 60%</strong> through feeder consolidation and network boundary analysis.",
+        "Modeled material demand for <strong>8 capital projects ($80M&ndash;$350M each) over 10 years</strong> in Excel, using cash-flow-driven forecasting with dynamic budget allocation, enabling Supply Chain and Construction to plan multi-year procurement."
       ],
       "subjects": [
         "Energy & Power Systems"
@@ -482,7 +481,8 @@ window.PORTFOLIO_DATA = {
       "date": "Feb 2026 – Present",
       "linkedProject": "fri-sampling",
       "bullets": [
-        "Conducting SEM signal processing research in the Signal Transformation and Image Representation (STIR) Group under Prof. Vivek Goyal, building MATLAB sub-Nyquist finite rate of innovation (FRI) reconstruction and empirical LTI/FWHM diagnostics to guide peak-width and noise modeling."
+        "Built a MATLAB peak detector that separates overlapping pulses in electron microscope detector signals, then fit a <strong>gamma-shaped pulse model</strong> to the extracted peaks, <strong>cutting waveform error 34.5%</strong> vs. a Gaussian baseline.",
+        "Extending the pulse model with autocorrelation-based analysis to characterize detector noise; chose established peak detection over FRI sub-Nyquist sampling for pulse recovery after FRI proved unreliable on noisy lab data."
       ],
       "links": [
         {
@@ -518,10 +518,7 @@ window.PORTFOLIO_DATA = {
       "company": "Boston University &bull; Boston, MA",
       "date": "Sep 2024 – Present",
       "bullets": [
-        "Supported four engineering courses: <strong>Statics</strong>, <strong>Probability &amp; Statistics</strong>, <strong>Computer Organization</strong>, and <strong>Algorithms</strong>.",
-        "Served classes of up to <strong>150 students</strong> through weekly lecture office hours, laboratory demonstrations, exam review sessions, and homework code walkthroughs.",
-        "Guided students toward <strong>first-principles understanding</strong> by applying Socratic questioning to probe conceptual gaps at the lowest level during weekly office hours.",
-        "Conducted <strong>adaptive lab and code demo sessions</strong> by calibrating guidance depth to individual student comprehension."
+        "Assisted students across four engineering courses: <strong>Computer Organization</strong>, <strong>Algorithms</strong>, <strong>Probability &amp; Statistics</strong>, and <strong>Statics</strong>."
       ],
       "subjects": [
         "Teaching & Education"
@@ -536,8 +533,7 @@ window.PORTFOLIO_DATA = {
       "company": "MIT Science Bowl &bull; Cambridge, MA",
       "date": "Oct 2023 – Present",
       "bullets": [
-        "Directed external communications for four annual science competitions, interfacing with <strong>100+ volunteers</strong> and <strong>400+ competitors</strong> per event.",
-        "Served as the central coordination point for real-time logistics execution, tournament room scheduling, and dispute resolution during competition weekends.",
+        "Directed communications and planning for <strong>three annual science competitions</strong>, coordinating <strong>80+ volunteers</strong> and <strong>150+ competitors</strong> per event and managing real-time logistics.",
         "Led the livestreaming efforts for the 2025 and 2026 Invitational final matches! Watch them here: <a href=\"https://youtu.be/jP7vkDDnlts?si=J7JM7Np4XJC5HElu\" target=\"_blank\" rel=\"noopener noreferrer\">2025 Invitational Highlights</a> and <a href=\"https://www.youtube.com/live/HPb6YbFPh9E?si=WrbE7jA686QlnmUS\" target=\"_blank\" rel=\"noopener noreferrer\">2026 Invitational</a>."
       ],
       "subjects": [
@@ -581,7 +577,7 @@ window.PORTFOLIO_DATA = {
     "expectedGraduation": "Expected May 2027",
     "degree": "B.S. in Computer Engineering",
     "minor": "Minor in Electrical Engineering",
-    "gpa": "GPA: 3.91 / 4.0",
+    "gpa": "GPA: 3.93 / 4.0",
     "clusters": [
       {
         "id": "hw",

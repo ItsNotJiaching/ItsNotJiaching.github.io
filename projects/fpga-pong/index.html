@@ -4,18 +4,18 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Playable FPGA Pong Game | Jiaxing Wang</title>
-    <meta name="description" content="Standalone arcade Pong replica implemented entirely in Verilog HDL running on FPGA hardware driving real-time 60Hz VGA output.">
+    <meta name="description" content="Two-player Pong game on an Artix-7 FPGA built in Verilog HDL in a team of 4, featuring Verilog ball-motion, collision, and scoring modules.">
     <meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
     <meta name="googlebot" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
     <link rel="canonical" href="https://itsnotjiaching.github.io/projects/fpga-pong/">
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="Jiaxing Wang">
     <meta property="og:title" content="Playable FPGA Pong Game | Jiaxing Wang">
-    <meta property="og:description" content="Standalone arcade Pong replica implemented entirely in Verilog HDL running on FPGA hardware driving real-time 60Hz VGA output.">
+    <meta property="og:description" content="Two-player Pong game on an Artix-7 FPGA built in Verilog HDL in a team of 4, featuring Verilog ball-motion, collision, and scoring modules.">
     <meta property="og:url" content="https://itsnotjiaching.github.io/projects/fpga-pong/">
     <meta name="twitter:card" content="summary">
     <meta name="twitter:title" content="Playable FPGA Pong Game | Jiaxing Wang">
-    <meta name="twitter:description" content="Standalone arcade Pong replica implemented entirely in Verilog HDL running on FPGA hardware driving real-time 60Hz VGA output.">
+    <meta name="twitter:description" content="Two-player Pong game on an Artix-7 FPGA built in Verilog HDL in a team of 4, featuring Verilog ball-motion, collision, and scoring modules.">
     
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -77,7 +77,7 @@
 
             <h1 class="project-page-title">Playable FPGA Pong Game</h1>
             <p class="project-page-subtitle">
-                Synthesizing a complete, standalone replica of the arcade classic Pong entirely in hardware using Verilog HDL, executing synchronous digital logic and driving real-time 60Hz VGA monitor outputs.
+                Built a two-player Pong game on an Artix-7 FPGA in Verilog HDL in a team of 4, outputting 640&times;480 VGA at 60 Hz with ball-motion updates at 25 Hz.
             </p>
             <div class="tech-tags project-header-tools">
                 <span class="tech-tags-label">Tools</span>
@@ -112,7 +112,11 @@
                             Methods / Steps
                         </h2>
                         <div class="project-section-content">
-                            <p class="placeholder-text">[Placeholder: Methods/Steps]</p>
+                            <p>Built in a team of 4. My contributions:</p>
+                            <ul>
+                                <li>Wrote Verilog <strong>ball-motion and collision modules</strong> for a two-player Pong game on an Artix-7 FPGA, updating position at <strong>25 Hz</strong> on a 640&times;480 playfield and handling bounces off 4 surfaces (2 paddles, 2 walls).</li>
+                                <li>Devised bounding-box collision and scoring logic using <strong>6-bit signed velocities</strong>, increasing ball speed on paddle hits and re-centering the ball after each point.</li>
+                            </ul>
                         </div>
                     </section>
 
@@ -170,8 +174,12 @@
                                     <span class="spec-value">Verilog HDL, Xilinx Vivado, FPGA Synthesis</span>
                                 </div>
                                 <div class="spec-row">
+                                    <span class="spec-label">Team &amp; Board</span>
+                                    <span class="spec-value">Team of 4 &bull; Artix-7 FPGA</span>
+                                </div>
+                                <div class="spec-row">
                                     <span class="spec-label">Display Interface</span>
-                                    <span class="spec-value">VGA 640&times;480 @ 60Hz Analog RGB</span>
+                                    <span class="spec-value">VGA 640&times;480 @ 60 Hz (25 Hz ball update)</span>
                                 </div>
                             </div>
                             <div class="sidebar-actions">
@@ -226,7 +234,7 @@
                     <span class="footer-sep">&bull;</span>
                     <a href="mailto:jwang2351@gmail.com" class="footer-link">jwang2351@gmail.com</a>
                 </div>
-                <p class="footer-updated">Last updated Nov 28, 2026</p>
+                <p class="footer-updated">Last updated Dec 28, 2026</p>
             </div>
         </div>
     </footer>
